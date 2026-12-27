@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-26T12:46:26.729619+00:00",
+ "generated": "2026-12-27T12:58:02.762643+00:00",
  "health": {
   "arbeitnow": "ok (900)",
-  "jobtech_sweden": "ok (26)",
+  "jobtech_sweden": "ok (25)",
   "remotive": "ok (11)",
   "jobicy": "ok (50)",
   "jooble": "FAILED: RuntimeError: JOOBLE_KEY not set (free key at jooble.org/api/about)",
-  "adzuna": "ok (70)",
+  "adzuna": "ok (62)",
   "keejob": "ok (35)",
   "remoteok": "ok (100)",
   "ats": "ok (63)",
   "jsearch": "FAILED: HTTPError: HTTP Error 404: Not Found"
  },
- "total_fetched": 1255,
+ "total_fetched": 1246,
  "jobs": [
   {
    "source": "jobtech",
@@ -33,46 +33,6 @@
    ],
    "region": "europe",
    "first_seen": "2026-12-21T14:47:44.424027+00:00"
-  },
-  {
-   "source": "jobtech",
-   "src_id": "31783336",
-   "title": "Software Engineer",
-   "company": "Senna AB",
-   "location": "Stockholm, Sweden",
-   "description": "SENNA is hiring Junior and Senior Software Engineers SENNA is an Engineering & IT firm operating in Sweden. We are looking for junior and senior Software Engineers in Stockholm, Gothenburg and Mälardalen. You will contribute to the development, testing and maintenance of software applications or embedded systems. We welcome developers specialising in backend, frontend, full-stack and embedded development. Your responsibilities will reflect your experience, technical background and interests. Responsibilities Develop, test and maintain software applications or embedded systems. Translate requirements into reliable and maintainable code. Contribute to technical design, code reviews and documentation. Troubleshoot issues and improve performance and software quality. Collaborate with developers, testers, product owners and other stakeholders. Qualifications A degree in Computer Science, Software Engineering or a related field, or equivalent practical experience. A strong foundation in one or more programming languages, such as Java, C#, Python, JavaScript/TypeScript or C/C++. Knowledge of Git, testing and structured development practices. Strong problem-solving skills and the ability to work independently and within a team. Good written and verbal communication skills in English. Swedish is an advantage. For junior candidates, we value a solid technical foundation, curiosity and a willingness to learn. Senior candidates should bring proven experience in software development and the ability to take ownership of technical tasks and design decisions. Experience with cloud platforms, APIs, CI/CD, embedded systems and AI applications is particularly relevant.",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31783336",
-   "posted": "2026-11-26T15:53:45+00:00",
-   "remote": false,
-   "id": "db42ed34d9950d93",
-   "score": 86,
-   "why": [
-    "title",
-    "skills: typescript, java, python, ci/cd, ai",
-    "junior-friendly"
-   ],
-   "region": "europe",
-   "first_seen": "2026-11-26T16:43:28.737402+00:00"
-  },
-  {
-   "source": "jobtech",
-   "src_id": "31783995",
-   "title": "Junior Cloud Backend Engineer inom IoT",
-   "company": "Friday Väst AB",
-   "location": "Malmö, Sweden",
-   "description": "Vill du vara med och utveckla molntjänsterna bakom uppkopplade produkter som används i människors hem världen över? Här får du börja din karriär i ett tvärfunktionellt team där mjukvara, molnteknik och uppkopplade produkter möts. Du får stöd av erfarna kollegor och möjlighet att växa in i rollen samtidigt som du bidrar med idéer, nyfikenhet och nya perspektiv. Om rollen Som Junior Cloud Software Engineer arbetar du med backendtjänster för företagets IoT-produkter. Du är med och utvecklar och förbättrar molnbaserade lösningar och samarbetar nära kollegor inom bland annat appar, backend och inbyggda system. Du behöver inte kunna allt från start. Det viktigaste är att du har en stabil programmeringsgrund, tycker om att lösa problem och vill utvecklas inom moln och IoT. Exempel på arbetsuppgifter Utveckla och vidareutveckla backendtjänster och API:er. Samarbeta med team som arbetar med appar, molnplattformar och inbyggda system. Testa idéer och ta fram prototyper tillsammans med teamet. Lära dig mer om AWS och hur molntjänster används i uppkopplade produkter. Bidra till kodgranskning, testning och teamets agila arbetssätt. Utforska och använda relevanta verktyg och open source-lösningar. Vem vi söker Vi tror att du är i början av din karriär – kanske nyutexaminerad eller med något års erfarenhet – och vill utvecklas som mjukvaruutvecklare. Du är nyfiken, initiativtagande och tycker om att lära dig tillsammans med andra. Vi ser gärna att du har: En högskole- eller civilingenjörsexamen inom Datateknik eller motsvarande Programmeringskunskaper i exempelvis TypeScript, JavaScript eller Node.js. Bra kunskap och erfarenhet av backendutveckling, API:er och mjukvaruutveckling. Starkt intresse för molntjänster, IoT och uppkopplade produkter. Det är mycket meriterande om du har kommit i kontakt med AWS, databaser, Docker, mikrotjänster eller protokoll som MQTT. Även projekt från utbildningen, examensarbete, praktik eller egna initiativ är relevanta. Du behöver inte ha arbetat med alla tekniker sedan tidigare. OM ANSTÄLLNINGEN: För denna tjänst kommer man börja som konsult via Friday med ambition att gå över i anställning hos kund efter en viss tid. ÖVRIG INFORMATION: Omfattning: Heltid Start: enligt överenskommelse Kontaktperson: Daniel Andersson Lön: Fast månadslön Ansök genom att klicka på länken nedan. Kom ihåg att vara snabb med din ansökan då vi gör löpande urval av kandidater och att annonsen kan stängs ner innan tjänsten är tillsatt om vi gått över till urvals och intervjufasen. I slutskedet av processen kommer vi även begära utdrag från belastningsregistret som man får komma in till Friday och öppna tillsammans med oss. OM FRIDAY: Genom att vara en partner både till våra kandidater och kunder strävar vi efter att hitta den bästa matchningen. Det gör vi genom att lära känna våra kunder och kandidater på riktigt! Vi ser självklart till att kunskaps- och erfarenhetskrav matchar, men framförallt lägger vi vikt vid samsyn kring värderingar och företagskultur som båda parter värdesätter. Vår passion är att hjälpa människor till rätt roll, arbetsplats och sammanhang inom IT och teknik. Därför grundade vi Friday med ambition att hjälpa dig till jobbet som ger dig fredagskänslan – varje dag! Vi riktar oss främst till dig som är i början av din karriär eller studerar vid högskola/universitet inom IT och Teknik. Vår övertygelse är att människor uppnår sin fulla potential när man ser fram emot att gå till jobbet varje morgon. ”Friday – everyday”, hur låter det?",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31783995",
-   "posted": "2026-11-26T18:35:06+00:00",
-   "remote": false,
-   "id": "0dcde610cd2d1051",
-   "score": 86,
-   "why": [
-    "title",
-    "skills: node, node.js, typescript, docker, aws",
-    "junior-friendly"
-   ],
-   "region": "europe",
-   "first_seen": "2026-11-27T16:28:46.054254+00:00"
   },
   {
    "source": "arbeitnow",
@@ -153,26 +113,6 @@
    "first_seen": "2026-12-25T13:28:53.187326+00:00"
   },
   {
-   "source": "jobtech",
-   "src_id": "31783366",
-   "title": "Embedded Software Engineer",
-   "company": "Senna AB",
-   "location": "Stockholm, Sweden",
-   "description": "SENNA is hiring Junior and Senior Embedded Software Engineers SENNA is an Engineering & IT firm operating in Sweden. We are looking for one junior and one senior Embedded Software Engineer in Stockholm, Gothenburg and Mälardalen. You will contribute to the development, testing and maintenance of embedded software in C or C++. Depending on the assignment, you may work with microcontrollers, real-time operating systems or embedded Linux. Your responsibilities will reflect your experience, technical background and interests. Responsibilities Develop, test and maintain embedded software in C or C++. Translate system requirements into reliable and maintainable code. Integrate software with hardware and troubleshoot issues on the target device. Contribute to software design, code reviews and technical documentation. Improve system performance, stability and resource efficiency. Collaborate with software developers, hardware engineers and testers. Qualifications A degree in Computer Science, Electrical Engineering, Embedded Systems or a related field, or equivalent practical experience. A strong foundation in C or C++. Hands-on experience with microcontrollers, real-time operating systems (RTOS) or embedded Linux. Familiarity with Git, debugging tools and structured testing. Good written and verbal communication skills in English. Swedish is an advantage. For junior candidates, we value a solid technical foundation, curiosity and a willingness to learn. Senior candidates should bring proven professional experience in embedded software development and the ability to take ownership of technical tasks and design decisions. Experience with device drivers, board bring-up, hardware interfaces and protocols such as CAN, SPI, I²C or UART, Python scripting, CI/CD, automated testing, functional safety or secure development is particularly relevant.",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31783366",
-   "posted": "2026-11-26T15:57:10+00:00",
-   "remote": false,
-   "id": "2a4150a98f35ce26",
-   "score": 66,
-   "why": [
-    "title",
-    "skills: python, ci/cd",
-    "junior-friendly"
-   ],
-   "region": "europe",
-   "first_seen": "2026-11-26T16:43:28.737402+00:00"
-  },
-  {
    "source": "keejob",
    "src_id": "251117",
    "title": "Développeur BI _ Centre d’Appel",
@@ -212,6 +152,25 @@
    "first_seen": "2026-12-25T13:28:53.187326+00:00"
   },
   {
+   "source": "remoteok",
+   "src_id": "1139530",
+   "title": "Full Stack Software Engineer",
+   "company": "SkyCell AG",
+   "location": "Worldwide",
+   "description": "Tags: full stack, dev, design, react, front end, infosec, docker, technical, customer support, testing, marketing, quality assurance, finance, java, postgres, typescript, api, ops, sys admin, medical, engineer, backend, digital nomad. Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter. ð Location: We are open to candidates based anywhere within Poland, Spain and Romania, with remote full working available within these countries . Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions. Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected pharma supply chains. Why SkyCell? ð± Purpose-Driven Work: Make a real difference by contributing to a more sustainable future in global logistics and healthcare. ð Innovation at Heart: Work with cutting-edge technology and be at the forefront of supply chain innovation. ð Stronger together: Join a supportive team of talented individuals from over 40 countries, where we work together every step of the way. ð¡ Growth Opportunities: We believe in investing in our people â continuous learning and development are key pillars of SkyCell. ð Award-Winning Culture: Join a workplace recognized for its commitment to excellence with a âGreat Place to workâ award, as well as a Platinum Ecovadis rating highlighting our sustainability and employee well-being. What You'll Do: You'll work closely with Product Managers, QA and designers, owning features across our Java/Quarkus backend and TypeScript/React frontend. Our customers are pharmaceutical companies, so our software is built to GxP standards: security, testing and documentation are part of everyday work. You will: Own features end to end, from refinement to production: backend (Java, Quarkus), frontend (TypeScript, React) and the API contract between them Design and evolve REST APIs and event-driven integrations (Kafka), with clear contracts, validation, error codes and backward compatibility Clarify requirements with Product Owners and QA, spotting gaps and edge cases early and proposing solutions with clear reasoning Build UI that matches designs, with attention to UX, accessibility and internationalisation Write secure, clean and maintainable code, and review colleagues' code quickly and constructively Develop and maintain automated tests (unit, integration, Gherkin, Playwright) Keep technical documentation for new and existing systems up to date Build and maintain AI-powered features (LLM integration, model versioning, evaluation) in a GxP-regulated context Make sure our software meets regulatory standards such as FDA 21 CFR Part 11 and EU GMP Annex 11 Monitor, troubleshoot and improve performance and reliability in production, along with the services, tools and processes around them What You'll Bring: Professional experience building and running software in production, on both backend and frontend Strong Java and TypeScript, with hands-on experience of Quarkus or Spring, and React Solid PostgreSQL/SQL skills, including query optimisation and migrations Experience with Domain-Driven Design or similar architectural patterns Secure coding in practice, including ",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+   "posted": "2026-12-26T00:00:04+00:00",
+   "remote": true,
+   "id": "b85645f441f65d6a",
+   "score": 65,
+   "why": [
+    "title",
+    "skills: react, typescript, java, docker, postgresql, postgres"
+   ],
+   "region": "remote",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
    "source": "greenhouse",
    "src_id": "gitlab:8955474002",
    "title": "Associate Backend Engineer",
@@ -237,7 +196,7 @@
    "title": "Embedded Software Engineer - Cybersecurity",
    "company": "Signal Processing Engineer (RF Processing & Analytics)",
    "location": "Paris",
-   "description": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver mission-critical systems to allied forces. Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges. We operate in a demanding environment where rigor, ownership, and execution are expected. About the Role We are looking for a highly technical Embedded Software Engineer specialized in Cybersecurity to define, implement, and verify security measures across our platforms. In this role, you will work directly with embedded software teams, system architects, and product owners to ensure secure design, secure implementation, and compliance with defense-grade cybersecurity expectations. You will help shape how security is integrated from hardware up through the application layer, influence secure architectural decisions, and drive compliance activities across diverse product lines. Responsibilities Define and specify secure embedded architectures such as secure boot, firmware updates, and key management Implement and integrate core cybersecurity features in embedded software (e.g., cryptographic primitives, secure storage, PKI) Collaborate with engineering teams to embed security into design and implementation workflows Validate, test, and harden systems to meet stringent cybersecurity requirements Lead technical cybersecurity risk analysis and threat modeling for embedded products Support and drive cybersecurity compliance efforts, including interaction with external stakeholders and certification bodies Produce clear, actionable documentation that aligns engineering work with compliance expectations. Candidate Requirements Educational Background: Degree in Computer Science, Electrical Engineering, Robotics, or a related field. Prior work in defense, aerospace, critical infrastructure, or other high-security domains Strong expertise in embedded cybersecurity, secure firmware, or system hardening. Hands-on experience with C/C++ embedded development; Python familiarity is a plus. Solid understanding of hardware-security primitives, TPM/SE integration, cryptographic protocols, and PKI. Complex Project Management: Avid learner with a demonstrated capacity to handle large-scale, complex projects – offering innovative solutions and leading teams to deliver outstanding results. Adaptability & Mobility: Thrives under pressure in a fast-paced, dynamic environment; embraces a “no-task-is-too-small” mentality. Communication & Influence: Excellent written and verbal communication, capable of leading diverse principals, from junior members to senior executives. Commitment: 100% dedication to Harmattan AI’s mission, vision, and ambitious growth plans, ready to go the extra mile to ensure operational excellence. We look forward to hearing how you can help shape the future of autonomous defense systems at Harmattan AI. Find more English Speaking Jobs in France on Arbeitnow",
+   "description": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver mission-critical systems to allied forces. Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges. We operate in a demanding environment where rigor, ownership, and execution are expected. About the Role We are looking for a highly technical Embedded Software Engineer specialized in Cybersecurity to define, implement, and verify security measures across our platforms. In this role, you will work directly with embedded software teams, system architects, and product owners to ensure secure design, secure implementation, and compliance with defense-grade cybersecurity expectations. You will help shape how security is integrated from hardware up through the application layer, influence secure architectural decisions, and drive compliance activities across diverse product lines. Responsibilities Define and specify secure embedded architectures such as secure boot, firmware updates, and key management Implement and integrate core cybersecurity features in embedded software (e.g., cryptographic primitives, secure storage, PKI) Collaborate with engineering teams to embed security into design and implementation workflows Validate, test, and harden systems to meet stringent cybersecurity requirements Lead technical cybersecurity risk analysis and threat modeling for embedded products Support and drive cybersecurity compliance efforts, including interaction with external stakeholders and certification bodies Produce clear, actionable documentation that aligns engineering work with compliance expectations. Candidate Requirements Educational Background: Degree in Computer Science, Electrical Engineering, Robotics, or a related field. Prior work in defense, aerospace, critical infrastructure, or other high-security domains Strong expertise in embedded cybersecurity, secure firmware, or system hardening. Hands-on experience with C/C++ embedded development; Python familiarity is a plus. Solid understanding of hardware-security primitives, TPM/SE integration, cryptographic protocols, and PKI. Complex Project Management: Avid learner with a demonstrated capacity to handle large-scale, complex projects – offering innovative solutions and leading teams to deliver outstanding results. Adaptability & Mobility: Thrives under pressure in a fast-paced, dynamic environment; embraces a “no-task-is-too-small” mentality. Communication & Influence: Excellent written and verbal communication, capable of leading diverse principals, from junior members to senior executives. Commitment: 100% dedication to Harmattan AI’s mission, vision, and ambitious growth plans, ready to go the extra mile to ensure operational excellence. We look forward to hearing how you can help shape the future of autonomous defense systems at Harmattan AI. Find Jobs in France on Arbeitnow",
    "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/embedded-software-engineer-cybersecurity-paris-115832",
    "posted": "2026-12-25T12:40:25+00:00",
    "remote": false,
@@ -250,6 +209,25 @@
    ],
    "region": "europe",
    "first_seen": "2026-12-26T12:46:26.729619+00:00"
+  },
+  {
+   "source": "arbeitnow",
+   "src_id": "intern-machine-learning-12-months-gilching-262891",
+   "title": "Intern - Machine Learning 12 months (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "description": "About the role: Join the Machine Learning department at Quantum Systems and contribute to autonomy and perception functions for our unmanned vehicles across air, land and sea domains. During this 12-month internship, you will work with experienced engineers on practical machine learning projects—from preparing sensor data, training and evaluating cutting-edge supervised models and improving the workflows on the cloud that bring our functions into real systems. Your project focus will depend on your interests, skills, and the team’s priorities. What is your Day to Day Mission: Our machine learning pipeline offers different internship areas of expertise including, but not limited to: Prepare, inspect, and curate datasets from cameras, LiDAR, telemetry, and other sensor sources. Support the development, training, and evaluation of machine learning and computer vision models. Help test and improve models for deployment on resource-constrained embedded systems. Contribute to reproducible training and evaluation workflows, including data and model tracking. Analyze results, document experiments, and share findings with colleagues across machine learning tasks, hardware, testing, and operations. Manage and extend our cloud services to automate and accelerate machine learning development. Develop and integrate AI agents that automate and streamline employee workflows across the development lifecycle. Improve the reliability, monitoring, security, and cost efficiency of our ML infrastructure. What you bring to the team: You are currently studying computer science, artificial intelligence, data science, or a related engineering subject, and are looking for a 12-month internship. You already have practical experience in machine learning and are interested in applying them to real-world systems. You can write Python and have used it for coursework, personal projects, or research. You are curious, analytical, and comfortable learning new tools and working through technical problems with a team. You communicate confidently in English and are able to explain your work and discuss ideas with colleagues. It is a plus if you have: Worked with a deep learning framework such as PyTorch or explored computer vision. Used Git and Linux, or worked with Docker, Kubernetes, cloud platforms, or GPU-based training. Handled image, geospatial, LiDAR, or other sensor data, or have an interest in simulation and synthetic data. Familiarity with embeddings, vector databases, similarity search and dataset visualization tools Basic experience with common cloud platform tooling Why Quantum-Systems: We believe in the power of combined efforts: straightforward tech expertise paired with a customer-centric focus. We are industry pioneers who are ambitious, bold, and visionary. We push limits, think outside-the-box and strive for technological excellence to shape the future of aerial data. We promise to be your runway for individual and professional growth. Our benefits: Flexible working hours: With trust-based working hours, you are not only responsible for your working hours, but also for your work-life balance. Mobile working: If it gets too turbulent for you in our office, you can get the necessary balance through mobile working. Stay active: With EGYM Wellpass, you get access to thousands of fitness and sports facilities — and of course, we subsidize the membership. Corporate Benefits: Your opportunity for attractive offers and discounts from well-known suppliers and brands, e.g. Adidas, Apple, Expedia. Employee events: We not only want to grow together, but also celebrate our successes together. Lunch-Card: Be powerful with delicious energy, daily lunch budget is sponsored. Company Shuttle: Enjoy our convenient shuttle service that picks you up from Laim in Munich and brings you to our location, with return trips at the end of the workday. About us: Quantum Systems is a leading European deep-tech company for unmanned systems across air, land and maritime domain",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/intern-machine-learning-12-months-gilching-262891",
+   "posted": "2026-12-26T12:31:34+00:00",
+   "remote": false,
+   "id": "50c015fe0363e8b6",
+   "score": 62,
+   "why": [
+    "skills: python, docker, machine learning, ai, deep learning",
+    "junior-friendly"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
   },
   {
    "source": "adzuna",
@@ -278,7 +256,7 @@
    "company": "Gleeson Recruitment Group",
    "location": "Wolverhampton, West Midlands, GB",
    "description": "Junior Software Engineer - £30K Wolverhampton based - Hybrid working - 3 days onsite per week The Junior Software Engineer/Developer will join a collaborative software development team, contributing to the development and maintenance of web applications using technologies such as Next.js, React, JavaScript, TypeScript, and C#. The role is suited to an individual at the early stages of their software development career who is keen to expand their technical knowledge, learn from experienced engin…",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/5999891080?se=7qT9IioB8hGH1MrkIn05GQ&utm_medium=api&utm_source=04d4f8bc&v=B008CB4061418D09F89F46A4CD7A7BE62C64023A",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5999891080?se=lvtW6_QB8hG9T98GgRMdPQ&utm_medium=api&utm_source=04d4f8bc&v=B008CB4061418D09F89F46A4CD7A7BE62C64023A",
    "posted": "2026-12-11T16:10:54+00:00",
    "remote": false,
    "id": "8d2be03fa9b37722",
@@ -316,7 +294,7 @@
    "title": "Applied Scientist (Internship), EMEA",
    "company": "Mistral.ai",
    "location": "Paris",
-   "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. The Role Mistral AI is seeking Applied Scientist Interns to drive innovative research and collaborate with clients on complex research projects. You will develop SOTA models across different modalities such as text, image, and speech. By developing novel methods and research ideas you will apply these models across a diverse set of use cases and domains. Working cross-functionally with both external and internal science, engineering, and product teams you will deliver high-impact AI solutions that turn the needle. What You Will Do Run pre-training, post-training and deploy state of the art models on clusters with thousands of GPUs. Generate and curate data for pre-training and post-training, working on evaluations and making sure the model's performance beats expectations. Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment. Collaborate with cross-functional teams to tackle complex use cases using agents and retrieval pipelines. Manage research projects and communications with client research teams. What We're Looking For Fluent in English with excellent communication skills — at ease explaining complex technical concepts to both technical and non-technical audiences. Expert with PyTorch or JAX. Not afraid of contributing to a big codebase; finds their way around independently with little guidance. Writes clean, readable, high-performance, fault-tolerant Python code. Doesn’t need roadmaps: moves independently and navigates uncertainty with confidence. Low-ego, collaborative and eager to learn. Track record of success through personal projects, professional projects or academia. Nice to have Pursuing a PhD / Master in a relevant field (Mathematics, Physics, Machine Learning) — exceptional candidates from other backgrounds welcome. Preferred duration: at least 6 months. Priority to candidates about to finalise their studies. Research experience in agents, multimodal models, world models, robotics, diffusion models, cybersecurity, 3D understanding/generation, or time-series analysis. Contributions to a large open-source or industry codebase. Publications in top academic journals or conferences. Enjoys improving existing code: typing, tests, CI pipelines. Location & work authorization: This internship is available only in France or the UK . Please apply only if you have the required work authorization to complete the internship in the relevant country for its full duration. What We Offer We offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks. For the most up-to-date details on benefits available in your location, please refer to our Benefits page . Privacy Policy Your privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy . Find more English Speaking Jobs in France on Arbeitnow",
+   "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. The Role Mistral AI is seeking Applied Scientist Interns to drive innovative research and collaborate with clients on complex research projects. You will develop SOTA models across different modalities such as text, image, and speech. By developing novel methods and research ideas you will apply these models across a diverse set of use cases and domains. Working cross-functionally with both external and internal science, engineering, and product teams you will deliver high-impact AI solutions that turn the needle. What You Will Do Run pre-training, post-training and deploy state of the art models on clusters with thousands of GPUs. Generate and curate data for pre-training and post-training, working on evaluations and making sure the model's performance beats expectations. Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment. Collaborate with cross-functional teams to tackle complex use cases using agents and retrieval pipelines. Manage research projects and communications with client research teams. What We're Looking For Fluent in English with excellent communication skills — at ease explaining complex technical concepts to both technical and non-technical audiences. Expert with PyTorch or JAX. Not afraid of contributing to a big codebase; finds their way around independently with little guidance. Writes clean, readable, high-performance, fault-tolerant Python code. Doesn’t need roadmaps: moves independently and navigates uncertainty with confidence. Low-ego, collaborative and eager to learn. Track record of success through personal projects, professional projects or academia. Nice to have Pursuing a PhD / Master in a relevant field (Mathematics, Physics, Machine Learning) — exceptional candidates from other backgrounds welcome. Preferred duration: at least 6 months. Priority to candidates about to finalise their studies. Research experience in agents, multimodal models, world models, robotics, diffusion models, cybersecurity, 3D understanding/generation, or time-series analysis. Contributions to a large open-source or industry codebase. Publications in top academic journals or conferences. Enjoys improving existing code: typing, tests, CI pipelines. Location & work authorization: This internship is available only in France or the UK . Please apply only if you have the required work authorization to complete the internship in the relevant country for its full duration. What We Offer We offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks. For the most up-to-date details on benefits available in your location, please refer to our Benefits page . Privacy Policy Your privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy . Find Jobs in France on Arbeitnow",
    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-internship-emea-paris-250465",
    "posted": "2026-12-24T09:40:15+00:00",
    "remote": false,
@@ -369,6 +347,26 @@
    "first_seen": "2026-12-25T13:28:53.187326+00:00"
   },
   {
+   "source": "jobicy",
+   "src_id": "171835",
+   "title": "Software Engineer - Python - Cloud - graduate level",
+   "company": "Canonical",
+   "location": "LATAM, Canada, USA",
+   "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders… Any",
+   "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
+   "posted": "2026-12-26T12:36:54+00:00",
+   "remote": true,
+   "id": "d7c29ff2ffec0880",
+   "score": 57,
+   "why": [
+    "title",
+    "skills: python, ai",
+    "junior-friendly"
+   ],
+   "region": "remote",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
    "source": "arbeitnow",
    "src_id": "medior-ai-engineer-utrecht-267516",
    "title": "Medior AI Engineer",
@@ -393,7 +391,7 @@
    "title": "Software Engineer - Product",
    "company": "Intonate",
    "location": "Zurich HQ",
-   "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closely with the founding team, product team, and healthcare professionals to develop reliable, scalable systems that solve complex real-world problems. What You'll Do Take full ownership of critical features and services, driving the entire software development lifecycle with limited supervision. Design, develop, test, and deploy highly performant, scalable, and resilient software systems. Contribute significantly to technical architecture discussions, making sound decisions that balance speed, reliability, security, and maintainability. Work closely with product managers, healthcare professionals, and other stakeholders to translate ambiguous requirements into well-defined technical solutions. Build and maintain integrations with existing healthcare software and hardware systems to deliver seamless end-to-end workflows. Help establish engineering standards, development practices, and technical foundations as the company grows. What You Bring A passionate engineer with several years of experience building great products using cutting-edge technologies. You feel comfortable working across the entire tech stack, with focus on backend development You’re autonomous and take pride in the code you write. You’re a problem solver who’s not afraid to come up with creative solutions and think holistically about software architecture. Experience in infrastructure and integrations are a big plus. Find more English Speaking Jobs in Switzerland on Arbeitnow",
+   "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closely with the founding team, product team, and healthcare professionals to develop reliable, scalable systems that solve complex real-world problems. What You'll Do Take full ownership of critical features and services, driving the entire software development lifecycle with limited supervision. Design, develop, test, and deploy highly performant, scalable, and resilient software systems. Contribute significantly to technical architecture discussions, making sound decisions that balance speed, reliability, security, and maintainability. Work closely with product managers, healthcare professionals, and other stakeholders to translate ambiguous requirements into well-defined technical solutions. Build and maintain integrations with existing healthcare software and hardware systems to deliver seamless end-to-end workflows. Help establish engineering standards, development practices, and technical foundations as the company grows. What You Bring A passionate engineer with several years of experience building great products using cutting-edge technologies. You feel comfortable working across the entire tech stack, with focus on backend development You’re autonomous and take pride in the code you write. You’re a problem solver who’s not afraid to come up with creative solutions and think holistically about software architecture. Experience in infrastructure and integrations are a big plus. Find Jobs in Switzerland on Arbeitnow",
    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/software-engineer-product-zurich-117351",
    "posted": "2026-12-24T12:40:18+00:00",
    "remote": false,
@@ -413,7 +411,7 @@
    "title": "Software Engineer - Platform",
    "company": "Intonate",
    "location": "Zurich HQ",
-   "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closely with the founding team, product team, and healthcare professionals to develop reliable, scalable systems that solve complex real-world problems. What You'll Do Take full ownership of critical features and services, driving the entire software development lifecycle with limited supervision. Design, develop, test, and deploy highly performant, scalable, and resilient software systems. Contribute significantly to technical architecture discussions, making sound decisions that balance speed, reliability, security, and maintainability. Work closely with product managers, healthcare professionals, and other stakeholders to translate ambiguous requirements into well-defined technical solutions. Build and maintain integrations with existing healthcare software and hardware systems to deliver seamless end-to-end workflows. Help establish engineering standards, development practices, and technical foundations as the company grows. What You Bring A passionate engineer with several years of experience building great products using cutting-edge technologies. You feel comfortable working across the entire tech stack, with focus on backend development You’re autonomous and take pride in the code you write. You’re a problem solver who’s not afraid to come up with creative solutions and think holistically about software architecture. Experience in infrastructure and integrations are a big plus. Find Jobs in Switzerland on Arbeitnow",
+   "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closely with the founding team, product team, and healthcare professionals to develop reliable, scalable systems that solve complex real-world problems. What You'll Do Take full ownership of critical features and services, driving the entire software development lifecycle with limited supervision. Design, develop, test, and deploy highly performant, scalable, and resilient software systems. Contribute significantly to technical architecture discussions, making sound decisions that balance speed, reliability, security, and maintainability. Work closely with product managers, healthcare professionals, and other stakeholders to translate ambiguous requirements into well-defined technical solutions. Build and maintain integrations with existing healthcare software and hardware systems to deliver seamless end-to-end workflows. Help establish engineering standards, development practices, and technical foundations as the company grows. What You Bring A passionate engineer with several years of experience building great products using cutting-edge technologies. You feel comfortable working across the entire tech stack, with focus on backend development You’re autonomous and take pride in the code you write. You’re a problem solver who’s not afraid to come up with creative solutions and think holistically about software architecture. Experience in infrastructure and integrations are a big plus. Find more English Speaking Jobs in Switzerland on Arbeitnow",
    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/software-engineer-platform-zurich-202223",
    "posted": "2026-12-24T12:40:18+00:00",
    "remote": false,
@@ -453,7 +451,7 @@
    "title": "AI Software Engineer",
    "company": "Intonate",
    "location": "Zurich HQ",
-   "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closely with the founding team, product team, and healthcare professionals to develop reliable, scalable systems that solve complex real-world problems. What You'll Do Take full ownership of critical features and services, driving the entire software development lifecycle with limited supervision. Design, develop, test, and deploy highly performant, scalable, and resilient software systems. Contribute significantly to technical architecture discussions, making sound decisions that balance speed, reliability, security, and maintainability. Work closely with product managers, healthcare professionals, and other stakeholders to translate ambiguous requirements into well-defined technical solutions. Build and maintain integrations with existing healthcare software and hardware systems to deliver seamless end-to-end workflows. Help establish engineering standards, development practices, and technical foundations as the company grows. What You Bring An engineer with experience building and shipping modern software products. Comfortable working across the stack, with solid skills in backend development. Passionate about writing maintainable, secure code—and take pride in building things that last. A problem solver who enjoys thinking about architecture, data flows, and long-term sustainability. Familiar with cloud infrastructure, distributed systems, and integrations (experience with enterprise-scale systems is a plus, but not required). Proactive, curious, and motivated by working in a fast-paced, collaborative startup environment. Find Jobs in Switzerland on Arbeitnow",
+   "description": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater precision. We cut through complexity and focus on building end-to-end integrated workflows that operate in sync with the existing healthcare software and hardware landscape. 1000+ organisations and doctors trust us in their day-by-day clinical work life. We've scaled to 3.5M+ patient session per year with a team operating from Switzerland, and continue to expand across Europe. If you're driven by impact, pace, and raising the bar, we'd love to speak with you. The Role We are looking for a strong Software Engineer to join our team and help build the technical foundations of intonate. As an early member of our engineering team, you will have significant technical ownership and autonomy. This is an opportunity to shape our product, architecture, and engineering practices from an early stage. We are looking for engineers who thrive on end-to-end execution, from concept to deployment, in a fast-paced environment. You'll work closely with the founding team, product team, and healthcare professionals to develop reliable, scalable systems that solve complex real-world problems. What You'll Do Take full ownership of critical features and services, driving the entire software development lifecycle with limited supervision. Design, develop, test, and deploy highly performant, scalable, and resilient software systems. Contribute significantly to technical architecture discussions, making sound decisions that balance speed, reliability, security, and maintainability. Work closely with product managers, healthcare professionals, and other stakeholders to translate ambiguous requirements into well-defined technical solutions. Build and maintain integrations with existing healthcare software and hardware systems to deliver seamless end-to-end workflows. Help establish engineering standards, development practices, and technical foundations as the company grows. What You Bring An engineer with experience building and shipping modern software products. Comfortable working across the stack, with solid skills in backend development. Passionate about writing maintainable, secure code—and take pride in building things that last. A problem solver who enjoys thinking about architecture, data flows, and long-term sustainability. Familiar with cloud infrastructure, distributed systems, and integrations (experience with enterprise-scale systems is a plus, but not required). Proactive, curious, and motivated by working in a fast-paced, collaborative startup environment. Find more English Speaking Jobs in Switzerland on Arbeitnow",
    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/ai-software-engineer-zurich-371332",
    "posted": "2026-12-24T12:40:18+00:00",
    "remote": false,
@@ -526,6 +524,26 @@
    ],
    "region": "europe",
    "first_seen": "2026-12-26T12:46:26.729619+00:00"
+  },
+  {
+   "source": "jobicy",
+   "src_id": "171964",
+   "title": "Software Engineer in Network Infrastructure",
+   "company": "Nebius",
+   "location": "Europe",
+   "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From… Entry-Level, Junior",
+   "url": "https://jobicy.com/jobs/171964-software-engineer-in-network-infrastructure-3",
+   "posted": "2026-12-26T19:36:54+00:00",
+   "remote": true,
+   "id": "f8c2dff63c995939",
+   "score": 54,
+   "why": [
+    "title",
+    "skills: ai",
+    "junior-friendly"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
   },
   {
    "source": "greenhouse",
@@ -649,7 +667,7 @@
    "title": "AI R&D (Intern)",
    "company": "Lemrock",
    "location": "Paris",
-   "description": "Who we are Lemrock builds the infrastructure of agentic commerce. Tomorrow, consumers won't just buy on e-commerce websites. They will discover, compare and purchase directly inside conversational AI interfaces like ChatGPT, Perplexity, and a growing long tail of specialized AI assistants. For brands, this is a major shift: if they are not present in these environments, they become invisible. Our mission: enable any brand to exist, sell and distribute in this new channel. We raised a €7M seed round (the first in Europe on this market), with Jean-Baptiste Rudelle, founder of Criteo, on our board, and the Bpifrance DeepTech label. Today, Lemrock is already: 150M+ conversations per month 200+ brand clients a $100B market structuring at high speed The role AI agents are becoming a new kind of user on the web. They search, compare and recommend on behalf of real people, and the rules of this new web are being written right now. As our AI R&D Intern, you help us understand how these agents behave and build what comes next. You go from an open question to an experiment, from the experiment to a clear answer, and from the answer to a prototype. You work directly with our AI and data team and the founders. Explore Test AI agents and assistants on real use cases, and map what they do well and where they fail Study how agents find, read and choose the information, products and tools they use Follow new models, protocols (MCP and others) and research, and tell the team what matters for us Experiment Turn open questions into clean experiments, and build the tooling to run them Design benchmarks and evaluations to compare agents, models and approaches Analyse the results and share clear conclusions: what is true, how sure we are, what to do next Build Prototype new tools, agents and features based on what you learn Work with the product and engineering teams to bring the best ideas to production Profile Must-have Student in engineering, computer science, data science, AI or a related field, looking for an internship (gap year or final year) Solid Python, and at ease in a codebase you did not write You have already built something with LLMs or agents: a personal, school or open source project you can show us You use AI coding tools (Claude Code, Cursor or similar) every day Rigorous: you check your results before you share them Curious and autonomous: you move forward on a question nobody has answered yet Professional English A plus A first experience in research, a lab or a startup MCP or other agent protocols, evaluations, web crawling or search Statistics and experiment design TypeScript French What you will get Open research questions in a field that is just taking shape, with real data to work on Your findings feed directly into the product Direct work with the founders, two of them repeat YC founders Real ownership from the first weeks, in an AI-first team Practical details 6-month internship, starting between January and March 2027. A \"convention de stage\" with your school is required. Find Jobs in France on Arbeitnow",
+   "description": "Who we are Lemrock builds the infrastructure of agentic commerce. Tomorrow, consumers won't just buy on e-commerce websites. They will discover, compare and purchase directly inside conversational AI interfaces like ChatGPT, Perplexity, and a growing long tail of specialized AI assistants. For brands, this is a major shift: if they are not present in these environments, they become invisible. Our mission: enable any brand to exist, sell and distribute in this new channel. We raised a €7M seed round (the first in Europe on this market), with Jean-Baptiste Rudelle, founder of Criteo, on our board, and the Bpifrance DeepTech label. Today, Lemrock is already: 150M+ conversations per month 200+ brand clients a $100B market structuring at high speed The role AI agents are becoming a new kind of user on the web. They search, compare and recommend on behalf of real people, and the rules of this new web are being written right now. As our AI R&D Intern, you help us understand how these agents behave and build what comes next. You go from an open question to an experiment, from the experiment to a clear answer, and from the answer to a prototype. You work directly with our AI and data team and the founders. Explore Test AI agents and assistants on real use cases, and map what they do well and where they fail Study how agents find, read and choose the information, products and tools they use Follow new models, protocols (MCP and others) and research, and tell the team what matters for us Experiment Turn open questions into clean experiments, and build the tooling to run them Design benchmarks and evaluations to compare agents, models and approaches Analyse the results and share clear conclusions: what is true, how sure we are, what to do next Build Prototype new tools, agents and features based on what you learn Work with the product and engineering teams to bring the best ideas to production Profile Must-have Student in engineering, computer science, data science, AI or a related field, looking for an internship (gap year or final year) Solid Python, and at ease in a codebase you did not write You have already built something with LLMs or agents: a personal, school or open source project you can show us You use AI coding tools (Claude Code, Cursor or similar) every day Rigorous: you check your results before you share them Curious and autonomous: you move forward on a question nobody has answered yet Professional English A plus A first experience in research, a lab or a startup MCP or other agent protocols, evaluations, web crawling or search Statistics and experiment design TypeScript French What you will get Open research questions in a field that is just taking shape, with real data to work on Your findings feed directly into the product Direct work with the founders, two of them repeat YC founders Real ownership from the first weeks, in an AI-first team Practical details 6-month internship, starting between January and March 2027. A \"convention de stage\" with your school is required. Find more English Speaking Jobs in France on Arbeitnow",
    "url": "https://www.arbeitnow.fr/jobs/companies/lemrock/ai-rd-intern-paris-366962",
    "posted": "2026-12-25T03:40:18+00:00",
    "remote": false,
@@ -684,6 +702,82 @@
    "first_seen": "2026-12-26T12:46:26.729619+00:00"
   },
   {
+   "source": "arbeitnow",
+   "src_id": "full-stack-software-engineer-paris-289487",
+   "title": "Full Stack Software Engineer",
+   "company": "Infinit",
+   "location": "Paris",
+   "description": "Job Title: Full Stack Software Engineer Type: Full-time Location: Paris What about us? Launched in 2023, INFINIT is a fast-growing fintech scale-up operating in multiple countries across Europe and Americas. At INFINIT we are on a mission to reshape the future of SMEs with AI at the forefront. Our all-in-one operating system has banking at its core, and empowers small business owners and their teams to seamlessly manage and optimize every aspect of their business with AI agents. By focussing on specific industries, INFINIT delivers tailored, high-value solutions, while building innovative AI products to further unlock significant growth opportunities for our customers. INFINIT operates globally, with ambitions to further expand its footprint to redefine the fintech landscape for SMEs worldwide. Join us on the INFINIT journey as we revolutionise the SME economy and drive meaningful impact through innovation 🚀 The Role We are hiring a Full Stack Software Engineer to drive our product development cycle. This role is built on the philosophy that the best engineers don't just write code, they build solutions. Your primary responsibility is to bridge the gap between business needs and technical execution, rapidly translating high-level goals into polished, shipped features. You will be expected to challenge requirements , bring a product-first mindset to the engineering team, and ensure every line of code adds tangible value. This role demands strong software engineering proficiency and acute product judgment to prioritize and ship high-impact features in a fast-paced environment. What do you need to be successful in this role? Exceptional software engineering and system design capability , with proven experience designing, building, and shipping production-grade, scalable systems across the full stack (including C#, Python, and Typescript proficiency), always prioritizing technical clarity and maintainable architecture. A \"Product-First\" Engineering Mindset , demonstrating the ability to analyze business needs and challenge assumptions. You don't just build what is asked; you build what is needed to move the needle for the product and the user. End-to-end feature ownership , driving the entire development lifecycle from defining requirements to robust implementation, QA, deployment and monitoring, maintaining high accountability for the final user and business outcome. Strategic communication skills , capable of seamlessly translating deep technical concepts for business stakeholders and, conversely, translating complex business objectives into prioritized, elegant engineering solutions. High-velocity development , leveraging modern developer tools (such as agentic coding or advanced automation techniques) to achieve accelerated delivery while rigorously upholding code quality and architectural integrity. What will you find working at INFINIT? Competitive Salary and Equity : We offer highly competitive salaries and a stake in our success with share options because we're building this together. Diverse and Inclusive Team : Join a dynamic and international team in excess of 8 nationalities. You'll have the chance to work with experienced professionals from around the world, fostering a rich learning environment. Inspiring Mission : We are dedicated to revolutionizing business financing and making a positive impact on the European economy. Your work at INFINIT will have a lasting effect on businesses and communities. Flexible Benefits: Access Flexible Retribution benefits with Swile through a convenient mobile app Health and Well-being: Your health matters to us. You will have access to top-quality Medical & Mental Health Insurance and corporate gym discounts. Quality Time Together : We foster a sense of community with annual gatherings and bi-weekly office team gatherings. You're more than welcome to join us for quality time. Personal Time Off : Enjoy flexibility with your personal time off as well as your birthday off. Flexibility a",
+   "url": "https://www.arbeitnow.fr/jobs/companies/infinit/full-stack-software-engineer-paris-289487",
+   "posted": "2026-12-26T12:07:29+00:00",
+   "remote": false,
+   "id": "394f57b51c78a8d0",
+   "score": 50,
+   "why": [
+    "title",
+    "skills: typescript, python, ai"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
+   "source": "arbeitnow",
+   "src_id": "full-stack-software-engineer-london-41793",
+   "title": "Full Stack Software Engineer",
+   "company": "Infinit",
+   "location": "London",
+   "description": "Job Title: Full Stack Software Engineer Type: Full-time Location: London What about us? Launched in 2023, INFINIT is a fast-growing fintech scale-up operating in multiple countries across Europe and Americas. At INFINIT we are on a mission to reshape the future of SMEs with AI at the forefront. Our all-in-one operating system has banking at its core, and empowers small business owners and their teams to seamlessly manage and optimize every aspect of their business with AI agents. By focussing on specific industries, INFINIT delivers tailored, high-value solutions, while building innovative AI products to further unlock significant growth opportunities for our customers. INFINIT operates globally, with ambitions to further expand its footprint to redefine the fintech landscape for SMEs worldwide. Join us on the INFINIT journey as we revolutionise the SME economy and drive meaningful impact through innovation 🚀 The Role We are hiring a Full Stack Software Engineer to drive our product development cycle. This role is built on the philosophy that the best engineers don't just write code, they build solutions. Your primary responsibility is to bridge the gap between business needs and technical execution, rapidly translating high-level goals into polished, shipped features. You will be expected to challenge requirements , bring a product-first mindset to the engineering team, and ensure every line of code adds tangible value. This role demands strong software engineering proficiency and acute product judgment to prioritize and ship high-impact features in a fast-paced environment. What do you need to be successful in this role? Exceptional software engineering and system design capability , with proven experience designing, building, and shipping production-grade, scalable systems across the full stack (including C#, Python, and Typescript proficiency), always prioritizing technical clarity and maintainable architecture. A \"Product-First\" Engineering Mindset , demonstrating the ability to analyze business needs and challenge assumptions. You don't just build what is asked; you build what is needed to move the needle for the product and the user. End-to-end feature ownership , driving the entire development lifecycle from defining requirements to robust implementation, QA, deployment and monitoring, maintaining high accountability for the final user and business outcome. Strategic communication skills , capable of seamlessly translating deep technical concepts for business stakeholders and, conversely, translating complex business objectives into prioritized, elegant engineering solutions. High-velocity development , leveraging modern developer tools (such as agentic coding or advanced automation techniques) to achieve accelerated delivery while rigorously upholding code quality and architectural integrity. What will you find working at INFINIT? Competitive Salary and Equity : We offer highly competitive salaries and a stake in our success with share options because we're building this together. Diverse and Inclusive Team : Join a dynamic and international team in excess of 8 nationalities. You'll have the chance to work with experienced professionals from around the world, fostering a rich learning environment. Inspiring Mission : We are dedicated to revolutionizing business financing and making a positive impact on the European economy. Your work at INFINIT will have a lasting effect on businesses and communities. Flexible Benefits: Access Flexible Retribution benefits with Cobee through a convenient mobile app Health and Well-being: Your health matters to us. You will have access to top-quality Medical & Mental Health Insurance and corporate gym discounts. Quality Time Together : We foster a sense of community with annual gatherings and bi-weekly office team gatherings. You're more than welcome to join us for quality time. Personal Time Off : Enjoy flexibility with your personal time off as well as your birthday off. Flexibility ",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/infinit/full-stack-software-engineer-london-41793",
+   "posted": "2026-12-26T12:07:30+00:00",
+   "remote": false,
+   "id": "c0c35facdffc5b9a",
+   "score": 50,
+   "why": [
+    "title",
+    "skills: typescript, python, ai"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
+   "source": "arbeitnow",
+   "src_id": "software-engineer-ml-ops-london-27369",
+   "title": "Software Engineer, ML Ops",
+   "company": "Cohere",
+   "location": "London",
+   "description": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! Why this team? Internal Infrastructure builds the infrastructure and tools used to train, evaluate, and serve Cohere's foundation models. You will work with AI researchers and ML engineers on stability, scalability, and observability. The work accelerates the models behind Cohere's platform, North. You will own the developer platform researchers use to write, build, and debug training code: dev environments, container images, CI, and training instrumentation. The role includes a compensated 24x7 on-call rotation. What you will do Run secure developer environments that stay controlled and accelerate developer velocity as the research org scales. Own container image build and CI/CD tooling. Instrument training code and build self-service tooling so researchers can see why a run failed and debug it themselves. Set infrastructure best practices through AI enablement, documentation, and office hours. Troubleshoot production failures and performance problems, and leave the system easier to operate than you found it. Build automation, infrastructure-as-code, and observability so the platform stays maintainable. We hire at more than one level. We set level based on the scope you've owned and how independently you drive work. You may be a good fit if you have Run a developer platform in production: CI, image builds, dev environments, or internal tooling that many engineers depend on. Made ML engineers or researchers faster without making the platform fragile. Enough Linux and Kubernetes to debug production systems. Experience operating a GPU cluster is a plus. Written software in Python or Go. You would rather extend a solid open-source project than rebuild it. Worked with researchers, ML engineers, or another team whose goals were not identical to yours. Found a bottleneck, proposed a fix, and driven it in a fast-moving environment. If this does not line up exactly with your experience, we still encourage you to apply. Full-Time Employees at Cohere enjoy these Perks: A weekly lunch stipend of $75/£75 or equivalent in your local currency for lunch. Full health and dental benefits, including a separate budget for mental health. RRSP matching, 401K, Pension Scheme. 100% Parental Leave top-up for up to 6 months, for either parent. Annual enrichment benefits: Arts & culture, fitness/wellness, quality time, and a workspace improvement credit. Education & learning stipend for conferences, courses, and coaching. 6 weeks of paid vacation (30 working days!) Budget for traveling to other offices if you are remote, plus an annual company offsite. How and Where We Work: Cohere is remote-friendly, but we also have offices in Toronto, London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul with more opening soon. For those in the office: a daily lunch program, plenty of snacks, and regular community and social events. For those not near an office: a co-working benefit so you can work alongside others in your city. Everyone receives a $500 home office stipend to set up your workspace properly. If any of the above doesn’t line up exactly with your experience, we still encourage you to apply. We str",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cohere/software-engineer-ml-ops-london-27369",
+   "posted": "2026-12-27T03:40:13+00:00",
+   "remote": false,
+   "id": "1e8b84cef8f3f2aa",
+   "score": 50,
+   "why": [
+    "title",
+    "skills: python, ci/cd, ai"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
+   "source": "arbeitnow",
+   "src_id": "software-engineer-java-london-385307",
+   "title": "Software Engineer (Java)",
+   "company": "Arq",
+   "location": "London",
+   "description": "About ARQ ARQ is one of the fastest-growing fintechs in the world. Our mission is to redefine how people interact with money across borders, building the infrastructure to move value seamlessly. We’re still early in our journey, which means every person who joins shapes the future of our product, culture, and growth. If you’re excited by big challenges, global impact, and the chance to grow fast with a world-class team, ARQ is the place to do it. What we're looking for As a Backend Engineer, you’ll design, develop, and maintain scalable, secure, and high-performing backend systems that power our innovative products. You’ll collaborate with a talented team to create solutions that drive financial inclusion and transform the way people manage their money. What you'll be doing The work will focus on greenfield development and improvement of existing systems Projects will include building REST APIs, engineering microservices and evolving a number of systems that our business depends on (e.g. card payments, treasury management, transactions booking, crypto liquidity) Our technology stack is based predominantly on Java 25 on the backend with Postgres database We rely on Spring Boot for quick and quality delivery We have a pragmatic approach to develop our business logic, focusing on clean code, with emphasis on maintainability and fast turnaround with TDD, DDD and continuous integration & delivery What you'll need Demonstrable experience in Backend development, with fluency in Java Bachelor's Degree (or above) in Computer Science, Mathematics, Physics, or other Engineering / Science disciplines Quick learner with an ambitious and results driven personality, with excellent communication skills (english fluency, verbal and written) Track record of building complex products that millions of people use in hypergrowth startups Benefits Competitive salary and benefits Stock options, so you own part of what you build Discretionary performance bonus The latest tools and technology A world-class team that will challenge and grow your skills The opportunity to help build the best fintech app in Latin America Office Policy: 3-4 days a week in-office Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/software-engineer-java-london-385307",
+   "posted": "2026-12-27T09:40:20+00:00",
+   "remote": false,
+   "id": "c2264f5127d74237",
+   "score": 50,
+   "why": [
+    "title",
+    "skills: java, postgres, rest"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
    "source": "adzuna",
    "src_id": "5982004175",
    "title": "Junior Software Developer UI | Java Frontend | Leitstellensoftware (m/w/d)",
@@ -702,25 +796,6 @@
    ],
    "region": "other",
    "first_seen": "2026-11-29T15:23:57.082803+00:00"
-  },
-  {
-   "source": "arbeitnow",
-   "src_id": "applied-scientist-optimisation-paris-216629",
-   "title": "Applied Scientist - Optimisation",
-   "company": "Mistral.ai",
-   "location": "Paris",
-   "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. About The Job Mistral AI is seeking Applied Scientists and Research Engineers focused on optimisation and operational research. You will post-train SOTA large language models to formulate and solve optimisation problems, and apply them to diverse use cases. Working cross-functionally with both external and internal science, engineering, and product teams you will deliver high-impact AI solutions. We are made of researchers, engineers, product builders, ex-founders who love tackling the most complex real world problems in the industry. What you will do Run pre-training, post-training and deploy state of the art models on clusters with thousands of GPUs. Generate and curate datasets for optimisation modelling (LP, MILP, constraint programming, scheduling, routing), and build evaluators and benchmarks for operational research tasks. Use solvers as verifiers to build reward signals for reinforcement learning. Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment. Collaborate with cross-functional teams to tackle complex use cases. Manage research projects and communications with client research teams. About you Fluent in English with excellent communication skills — at ease explaining complex technical concepts to both technical and non-technical audiences. Expert with PyTorch or JAX. Experience training or fine-tuning large language models for reasoning, code, or mathematics. Strong background in operational research or mathematical optimisation, with hands-on experience using solvers (e.g. Gurobi, CPLEX, OR-Tools) and modelling languages (e.g. Pyomo, AMPL). Not afraid of contributing to a big codebase; finds their way around independently with little guidance. Writes clean, readable, high-performance, fault-tolerant Python code. Doesn’t need roadmaps: moves independently and navigates uncertainty with confidence. Low-ego, collaborative and eager to learn. Track record of success through personal projects, professional projects or academia. Nice to have Ex-founder or builder PhD / Master in a relevant field (Operational Research, Applied Mathematics, Machine Learning) — exceptional candidates from other backgrounds welcome. Experience with reinforcement learning using verifiable rewards. Experience with LLM-based optimisation modelling (e.g. NL4Opt-style problem formulation). Industry experience in supply chain, logistics, energy, or scheduling. Experience working on large code bases or large machine learning models at scale. Contributions to a large open-source or industry codebase. Publications in top academic journals or conferences. Enjoys improving existing code: typing, tests, CI pipelines. What We Offer We offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks. For the most up-to-date details on benefits available in your location, please refer to our Benefits page . Privacy Policy Your privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy . Find Jobs in France on Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-optimisation-paris-216629",
-   "posted": "2026-12-24T09:40:15+00:00",
-   "remote": false,
-   "id": "7da481d242e44c81",
-   "score": 48,
-   "why": [
-    "skills: python, llm, machine learning, ai",
-    "visa/relocation"
-   ],
-   "region": "europe",
-   "first_seen": "2026-12-24T13:37:27.819946+00:00"
   },
   {
    "source": "keejob",
@@ -743,24 +818,6 @@
   },
   {
    "source": "arbeitnow",
-   "src_id": "cloud-and-platform-engineer-zurich-360577",
-   "title": "Cloud and Platform Engineer",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Zurich, Zürich, Switzerland",
-   "description": "For a renowned Swiss bank in Zurich, we are looking for an experienced cloud and platform engineer. You will provision and run platform services as code, depending on the team, with a focus on Entra ID automation, a data platform on Azure or a Kafka platform on Kubernetes. Your tasks Provision platform services with infrastructure as code, using Terraform, Helm and GitLab Automate build, test and release processes and run CI/CD pipelines Operate and develop Azure Kubernetes and storage accounts Depending on the team, automate Entra ID, build a data platform on Azure Postgres with lakehouse technologies, or upgrade Confluent Kafka on Kubernetes Your profile German at C1 level or higher, the project language is German. Understanding of Swiss German is expected Very good Azure skills and experience with Kubernetes Infrastructure as code with Terraform DevOps toolchain with Git, GitLab, Docker and CI/CD Experience applying cloud security technologies Several years of experience at senior level Nice to have Go, Python or Bash OAuth, SAML, OpenID Connect and Conditional Access Iceberg or Delta, Denodo Find more English Speaking Jobs in Switzerland on Arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-360577",
-   "posted": "2026-12-23T06:31:34+00:00",
-   "remote": false,
-   "id": "1ec204fd4cbfc8c8",
-   "score": 46,
-   "why": [
-    "skills: python, docker, ci/cd, postgres, azure"
-   ],
-   "region": "europe",
-   "first_seen": "2026-12-25T13:28:53.187326+00:00"
-  },
-  {
-   "source": "arbeitnow",
    "src_id": "software-engineer-database-amsterdam-482579",
    "title": "Software Engineer - Database",
    "company": "Motherduck",
@@ -774,25 +831,6 @@
    "why": [
     "title",
     "skills: java, rest, ai"
-   ],
-   "region": "europe",
-   "first_seen": "2026-12-24T13:37:27.819946+00:00"
-  },
-  {
-   "source": "arbeitnow",
-   "src_id": "testing-intern-munich-240127",
-   "title": "Testing Intern (m/f/d)",
-   "company": "Neuverge Tron",
-   "location": "Munich, Germany",
-   "description": "Join Us at the Ground Level of Something Big Are you ready to help shape the future of clean energy from day one? This is a unique opportunity to gain hands-on experience in a growing company and contribute to the development of innovative clean energy solutions. If you’re looking for a dynamic internship with real responsibilities, plenty of learning opportunities, and the chance to contribute your own ideas, we would love to hear from you! Your Responsibilities Support the product testing cycle, including requirements analysis, design reviews, test case preparation, test execution, and documentation of test results Help identify, analyze, document, and track software defects, working closely with the development team to support their resolution Assist in developing and maintaining automated tests, testing tools, and testing environments Participate in testing web applications, mobile applications, and APIs under the guidance of experienced team members Contribute ideas for improving testing processes, product quality, and development efficiency This internship is based onsite at our Munich office. Your Profile Currently pursuing or recently completed a bachelor’s or master’s degree in Computer Science, Software Engineering, Information Technology, Electrical Engineering, or a related field Proficiency in English (B2+), good knowledge of Mandarin Chinese is a strong advantage Basic understanding of software development and testing principles Familiarity with at least one programming language, such as Python or Java Initial exposure to SQL, API testing, UI automation, or testing frameworks such as Pytest is a plus Strong analytical and problem-solving skills, with an eye for detail A proactive and collaborative mindset, good communication skills, and a willingness to learn Interest in clean energy, photovoltaic technology, or energy storage systems is a plus Previous professional experience is not required. We welcome candidates who have gained relevant knowledge through university coursework, personal projects, internships, or working student positions. Be part of an ambitious journey at the forefront of clean energy innovation. If you’re ready to learn, grow, and make an impact from day one, we look forward to receiving your application! Find Jobs in Germany on Arbeitnow",
-   "url": "https://www.arbeitnow.com/jobs/companies/neuverge-tron/testing-intern-munich-240127",
-   "posted": "2026-12-24T06:40:12+00:00",
-   "remote": false,
-   "id": "4d88540d911294f3",
-   "score": 46,
-   "why": [
-    "skills: java, python",
-    "junior-friendly"
    ],
    "region": "europe",
    "first_seen": "2026-12-24T13:37:27.819946+00:00"
@@ -816,6 +854,24 @@
    ],
    "region": "other",
    "first_seen": "2026-12-26T12:46:26.729619+00:00"
+  },
+  {
+   "source": "arbeitnow",
+   "src_id": "cloud-and-platform-engineer-zurich-409680",
+   "title": "Cloud and Platform Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Zurich, Zürich, Switzerland",
+   "description": "For a renowned Swiss bank in Zurich, we are looking for an experienced cloud and platform engineer. You will provision and run platform services as code, depending on the team, with a focus on Entra ID automation, a data platform on Azure or a Kafka platform on Kubernetes. Your tasks Provision platform services with infrastructure as code, using Terraform, Helm and GitLab Automate build, test and release processes and run CI/CD pipelines Operate and develop Azure Kubernetes and storage accounts Depending on the team, automate Entra ID, build a data platform on Azure Postgres with lakehouse technologies, or upgrade Confluent Kafka on Kubernetes Your profile German at C1 level or higher, the project language is German. Understanding of Swiss German is expected Very good Azure skills and experience with Kubernetes Infrastructure as code with Terraform DevOps toolchain with Git, GitLab, Docker and CI/CD Experience applying cloud security technologies Several years of experience at senior level Nice to have Go, Python or Bash OAuth, SAML, OpenID Connect and Conditional Access Iceberg or Delta, Denodo Find Jobs in Switzerland on Arbeitnow",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-409680",
+   "posted": "2026-12-27T09:31:30+00:00",
+   "remote": false,
+   "id": "1ec204fd4cbfc8c8",
+   "score": 46,
+   "why": [
+    "skills: python, docker, ci/cd, postgres, azure"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-25T13:28:53.187326+00:00"
   },
   {
    "source": "arbeitnow",
@@ -855,6 +911,44 @@
    "first_seen": "2026-12-26T12:46:26.729619+00:00"
   },
   {
+   "source": "arbeitnow",
+   "src_id": "remote-software-engineer-operations-research-212898",
+   "title": "Software Engineer, Operations Research",
+   "company": "Circuithub",
+   "location": "Remote",
+   "description": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world of prototyping and low-volume production: a 10x throughput improvement in one of the world's most foundational industries. We've raised $45M from top-tier investors including Plural, Y Combinator and Google Ventures, and we're already profitable. Our customers include a major EV maker, a top AI lab and many of the worlds largest companies. The Grid isn't a prototype. It's live, scaling fast and delivering real revenue, and we're building the team that will scale it further. What you'll do CircuitHub builds circuit boards on demand, every order different. Each day thousands of decisions are made: which orders run on which machines, which parts to buy and when, what to promise a customer and what to charge. You'll build the models behind those decisions. Plan the factory. Schedule orders, panels and machines across our factories for throughput and on-time delivery, and know days ahead when we will run out of work or capacity. Model the Grid. The Grid is our factory-scale robot: dozens of movers, gantries, printers and ovens. Model how work flows through it, find the bottlenecks, and tell us what the next machine or change is worth. Price and promise. Estimate what an order really costs in labour, machine time and parts, and help set prices and lead times that win work and make money. Buy smarter. Decide what parts and consumables to stock, when to order them, and how much risk of a shortage to accept. Put it into production. Your models don't live in a spreadsheet: they run every day, feed the planning and quoting systems, and get checked against what actually happened. What we look for A quantitative background in operations research, applied maths, statistics, quantitative finance, economics or a similar field, and a record of models that changed real decisions. Optimisation: linear and integer programming, constraint programming, or heuristics, and judgement about when a simple rule beats a solver. Simulation and forecasting: building a model of a messy system, calibrating it to data and saying how far to trust it. Strong Python and SQL. You write code other people can run and rely on. You use coding agents to move faster and take full ownership of what they produce. Curiosity about how things are physically made. You'll spend time in our factories in the US and UK. Manufacturing experience is welcome but not required. If you have priced risk, optimised a portfolio or forecast demand, the problems here will feel familiar. Stack Modelling: Python, OR-Tools, simulation Data: PostgreSQL, Snowflake, dbt, Dagster Agents: Claude Code and Codex throughout Location Remote anywhere, or from our offices in London or Cambridge (UK) if you prefer, with regular visits to our factories in the UK and US. Pay UK £80k–£125k · US $125k–$250k, depending on experience, plus equity. Compensation: £80K – £125K • Offers Equity • Multiple Ranges UK • £80K – £125K • Offers Equity US • $125K – $250K • Offers Equity Find Jobs in Germany on Arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+   "posted": "2026-12-26T21:40:12+00:00",
+   "remote": true,
+   "id": "291a509e04053fc5",
+   "score": 45,
+   "why": [
+    "title",
+    "skills: python, postgresql, ai"
+   ],
+   "region": "remote",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
+   "source": "jobicy",
+   "src_id": "172018",
+   "title": "Full Stack Web Engineer (Python & React)",
+   "company": "Oowlish Technology",
+   "location": "Argentina, Brazil, Mexico",
+   "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work… Senior",
+   "url": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
+   "posted": "2026-12-27T00:37:20+00:00",
+   "remote": true,
+   "id": "e4fca7376aa2273f",
+   "score": 45,
+   "why": [
+    "title",
+    "skills: react, python"
+   ],
+   "region": "remote",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
    "source": "adzuna",
    "src_id": "5996304419",
    "title": "Graduate Software Developer",
@@ -873,6 +967,26 @@
    ],
    "region": "other",
    "first_seen": "2026-12-10T22:18:34.223922+00:00"
+  },
+  {
+   "source": "arbeitnow",
+   "src_id": "founding-deployment-strategist-london-438553",
+   "title": "Founding Deployment Strategist",
+   "company": "True Talent Solutions Partners",
+   "location": "London",
+   "description": "About the Role Join an early-stage AI company building tools to improve commercial insurance workflows. As the first dedicated deployment hire, you will bring the product into broker firms, guide pilots through to live use, and help shape the deployment approach as the team grows. What You'll Do Lead customer deployments from kickoff and workflow shadowing through configuration, user acceptance testing, live use, and pilot readout. Work on-site with broker teams to understand renewal workflows and configure AI agents around their needs. Manage client communications, data gathering, project gates, and stakeholder relationships across active pilots. Build trust with skeptical business leaders and compliance teams while serving as the customer-facing representative for the product. Translate field learnings and business workflows into deployment playbooks and product requirements for engineers. Help convert successful pilots into broader deployments and expand use across additional business lines. As the team grows, help build the deployment function and its operating playbook. What We're Looking For Two to six years of experience in enterprise software deployment or implementation, management consulting, or investment banking. Experience implementing software in large organizations and managing senior stakeholders through complex projects. Strong client-facing skills, including the ability to win over skeptical users and keep projects on track. Hands-on experience with AI tools such as Claude, and ideally building demos or prototypes with AI development tools. Comfort working in an early-stage environment where you must create structure and solve problems without an established playbook. Experience with insurance brokers or commercial insurance workflows is useful, but insurance expertise is not required. Willingness to travel regularly to broker offices across the UK. Compensation & Benefits Base salary: £70,000 to £150,000. Visa sponsorship details were not provided. Location On-site in London, England, United Kingdom, with regular travel to broker offices across the UK. Compensation: £70K – £150K • £70K – £150K Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-deployment-strategist-london-438553",
+   "posted": "2026-12-27T03:40:14+00:00",
+   "remote": false,
+   "id": "668bdb92eab2f4f5",
+   "score": 44,
+   "why": [
+    "skills: ai",
+    "junior-friendly",
+    "visa/relocation"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
   },
   {
    "source": "greenhouse",
@@ -933,25 +1047,6 @@
   },
   {
    "source": "arbeitnow",
-   "src_id": "2027-software-engineer-digital-transformation-london-207459",
-   "title": "2027 - Software Engineer, Digital Transformation",
-   "company": "Capstoneinvestmentadvisors",
-   "location": "London",
-   "description": "<p>&nbsp;</p> <p><strong>We see the world differently at Capstone Investment Advisors. You will, too.</strong></p> <p>&nbsp;</p> <p><span data-teams=\"true\">Capstone is a global, alternative investment management firm operating across a broad range of derivatives-based strategies with a deep understanding of volatility. With approximately $14.6 billion of AUM and 315 employees (as of September 1, 2026, Capstone was formed in 2007 and is headquartered in New York with offices in London, Amsterdam, Tokyo, California, Stamford, Boston, and Milan.</span></p> <p><span data-teams=\"true\">At Capstone, we constantly aim to expand our view of how WE SEE THE WORLD DIFFERENTLY® in order to create opportunity. Our commitment to provoking the evolution of asset management provides us with a perpetual hunger for knowledge that we believe drives the improvement of our particular approach to investment. We seek to harness the complexities of global derivatives markets with disciplined strategic insight, an experienced, accomplished team and advanced technology to create sustainable value. We’ve created a particular approach to investment that we believe drives continuous improvement and opportunities for our clients, team and industry.</span></p> <p><strong><span data-teams=\"true\">Overview:</span></strong></p> <p><span data-teams=\"true\">We’re looking for a highly motivated python engineer to supercharge our “Citizen Developer” community – meaning any employee outside of the technology department, who is embracing Python and AI to synthesize data and automate their day-to-day workflow. You’ll build and own the tooling and SDLC for our Citizen Developers, whilst partnering with them as a mentor and tutor to understand their ideas and pain points, earn their trust, suggest solutions, and make the adoption of new skills and tooling stick.</span></p> <p><span data-teams=\"true\">You’ll be supported by the Head of Digital Transformation, the AI team and Python engineers across the broader tech team to ensure employees of every seniority, tenure and role embrace and leverage python, data and AI to its full extent.</span></p> <p>&nbsp;</p> <p>You’ll work with autonomy, make key technical decisions, and interact with a broad range of technologies, programming languages and AI tools. The role offers exposure to the many diverse teams across the entirety of the business, and an opportunity to deliver unique, high-priority initiatives across our stack.</p> <p>The ideal candidate is an agent for change who brings cross-functional technical knowledge, a proven passion for AI, pride in the quality of their technical work, a collaborative “get things done” mentality, and an ability to bring innovative ideas to life. You get energy from helping other people succeed and embrace technology. You’re a change agent who enjoys listening to colleagues, understanding how they work, and helping them turn an idea or frustration into a useful solution. You can explain technical concepts clearly, earn trust across teams, and bring people along through change.</p> <p>&nbsp;</p> <p>&nbsp;</p> <p><strong>Responsibilities and Impact:</strong></p> <ul> <li>Design, build and maintain the SDLC for Capstone’s citizen developers, including: building the tooling needed for safe, useful and maintainable solutions; reviewing and signing-off Citizen Developer projects; documenting best practices for usage by Citizen Developers themselves as well as our AI “tutor” mode</li> <li>Partner with, mentor and champion Citizen Developers across the firm in automating their workflows and creating meaningful data visualizations</li> <li>Build, run and maintain a centralised process to monitor and improve code quality across the firm</li> <li>Collaborate with the Head of Digital Transformation in the strategic delivery of mentoring, training and documentation to support effective AI and Python adoption across the firm</li> <li>Collaborate with functional experts and other engineers across the firm t",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/capstoneinvestmentadvisors/2027-software-engineer-digital-transformation-london-207459",
-   "posted": "2026-12-25T15:55:30+00:00",
-   "remote": false,
-   "id": "604084ef42ff72a3",
-   "score": 42,
-   "why": [
-    "title",
-    "skills: python, ai"
-   ],
-   "region": "europe",
-   "first_seen": "2026-12-26T12:46:26.729619+00:00"
-  },
-  {
-   "source": "arbeitnow",
    "src_id": "software-engineer-london-29130",
    "title": "Software Engineer",
    "company": "ABC Industries",
@@ -970,23 +1065,22 @@
    "first_seen": "2026-12-26T12:46:26.729619+00:00"
   },
   {
-   "source": "adzuna",
-   "src_id": "5979591701",
-   "title": "C# Backend Developer (Junior/Medior)",
-   "company": "Lely",
-   "location": "Maassluis, Zuid-Holland, NL",
-   "description": "Wat is jouw rol? Als C# Backend Developer ontwikkel je software die direct bijdraagt aan slimmer en efficiënter voeren op het melkveebedrijf. Je bouwt en onderhoudt backendoplossingen die ervoor zorgen dat de verschillende producten en toepassingen binnen ons feeding portfolio goed met elkaar samenwerken. Je werkt aan software die onderdeel is van oplossingen die dagelijks op het boerenbedrijf worden gebruikt. Daarbij houd je je bezig met verschillende aspecten van softwareontwikkeling, van het…",
-   "url": "https://www.adzuna.nl/details/5979591701?utm_medium=api&utm_source=04d4f8bc",
-   "posted": "2026-11-26T13:51:53+00:00",
-   "remote": false,
-   "id": "e95da6fc738f55f5",
-   "score": 40,
+   "source": "remoteok",
+   "src_id": "1139534",
+   "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "description": "Tags: devops. As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: This is a Services TechOps Engineer position on the CrowdStrike Professional Services team, designing, building, and operating the agentic AI systems that amplify our consulting and internal operations teams. You'll own production AI tooling end-to-end, from open-ended stakeholder requests through architecture, security review, rollout, and ongoing operation, using AI agents as personal force multipliers to deliver at amplified velocity and scope. If you thrive where cross-functional collaboration cultivates budding ideas into flourishing production systems, this role is for you. What You'll Do: Lead agentic AI systems end-to-end through iterative refinement, owning design, security hardening, phased deployment, and ongoing maintenance. Translate stakeholder requirements into clear technical solutions and seamless user experiences, bridging business and engineering across technical and non-technical audiences. Architect multi-agent systems with interoperability, security, scalability, and cost as primary design constraints. Define benchmarks for agent performance, accuracy, cost, and reliability; surface what matters to decision-makers. Deliver within the approved service portfolio, navigating approval gates and existing infrastructure pragmatically rather than defaulting to net-new proposals. Advise leadership on AI strategy and roadmap, mentor team members, and stay current with advancements in LLMs and agentic frameworks. Own production incident response across a broad service portfolio: hands-on troubleshooting, runbook maintenance, and participation in a 24/7 on-call rotation. What You'll Need: Effective use of AI agents to deliver at amplified velocity and scope, directing AI through open-ended, multi-step work; comfortable applying adversarial-validation patterns (Challenger agents, confidence scoring, mandatory dissent) to prevent LLM groupthink in production systems. Proven track record integrating LLM-based solutions into production at scale, with hands-on experience in at least one agentic framework (CrewAI, LangGraph, ADK, or similar) covering agent lifecycle, tool use, memory, and orchestration. Production-quality Python with type hints, testing, and CI/CD discipline, increasingly applied through directing and reviewing AI-generated implementations. Systems thinking and full-stack mindset; reasons about how changes propagate across services, data pipelines, frontends, and infrastructure, with deliberate use of REST APIs, CI/CD, automated testing, and gated rollouts (feature flags, staged UAT) to balance iteration speed and safety. Working knowledge of AWS across a multi-account production environment (SQS/SNS, D",
+   "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+   "posted": "2026-12-26T01:00:22+00:00",
+   "remote": true,
+   "id": "6e01aa8406ce98fe",
+   "score": 41,
    "why": [
-    "title",
-    "junior-friendly"
+    "skills: python, ci/cd, llm, rest, ai, aws"
    ],
-   "region": "other",
-   "first_seen": "2026-11-26T16:43:28.737402+00:00"
+   "region": "remote",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
   },
   {
    "source": "adzuna",
@@ -1110,30 +1204,11 @@
    "title": "Applied Scientist - Tabular Data",
    "company": "Mistral.ai",
    "location": "Paris",
-   "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. About The Job Mistral AI is seeking Applied Scientists and Research Engineers focused on tabular data. You will design, train, and deploy SOTA models that understand, query, and reason over structured data, and apply them to diverse use cases. Working cross-functionally with both external and internal science, engineering, and product teams you will deliver high-impact AI solutions. We are made of researchers, engineers, product builders, ex-founders who love tackling the most complex real world problems in the industry. What you will do Run pre-training, post-training and deploy state of the art models on clusters with thousands of GPUs. Generate and curate datasets of tables, spreadsheets and databases, and build evaluators and benchmarks for table understanding, text-to-SQL, and prediction on tabular data. Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment. Collaborate with cross-functional teams to tackle complex use cases. Manage research projects and communications with client research teams. About you Fluent in English with excellent communication skills — at ease explaining complex technical concepts to both technical and non-technical audiences. Expert with PyTorch or JAX. Experience training or fine-tuning large language models, or tabular foundation models (e.g. TabPFN). Strong background in machine learning on tabular data, including classical baselines (e.g. gradient boosting), and comfortable with SQL, pandas, and messy real-world data. Not afraid of contributing to a big codebase; finds their way around independently with little guidance. Writes clean, readable, high-performance, fault-tolerant Python code. Doesn’t need roadmaps: moves independently and navigates uncertainty with confidence. Low-ego, collaborative and eager to learn. Track record of success through personal projects, professional projects or academia. Nice to have Ex-founder or builder PhD / Master in a relevant field (Computer Science, Statistics, Machine Learning) — exceptional candidates from other backgrounds welcome. Experience with text-to-SQL, table question answering, or spreadsheet agents. Experience with reinforcement learning using verifiable rewards (e.g. query execution). Experience working on large code bases or large machine learning models at scale. Contributions to a large open-source or industry codebase. Publications in top academic journals or conferences. Enjoys improving existing code: typing, tests, CI pipelines. What We Offer We offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks. For the most up-to-date details on benefits available in your location, please refer to our Benefits page . Privacy Policy Your privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy . Find more English Speaking Jobs in France on Arbeitnow",
+   "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. About The Job Mistral AI is seeking Applied Scientists and Research Engineers focused on tabular data. You will design, train, and deploy SOTA models that understand, query, and reason over structured data, and apply them to diverse use cases. Working cross-functionally with both external and internal science, engineering, and product teams you will deliver high-impact AI solutions. We are made of researchers, engineers, product builders, ex-founders who love tackling the most complex real world problems in the industry. What you will do Run pre-training, post-training and deploy state of the art models on clusters with thousands of GPUs. Generate and curate datasets of tables, spreadsheets and databases, and build evaluators and benchmarks for table understanding, text-to-SQL, and prediction on tabular data. Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment. Collaborate with cross-functional teams to tackle complex use cases. Manage research projects and communications with client research teams. About you Fluent in English with excellent communication skills — at ease explaining complex technical concepts to both technical and non-technical audiences. Expert with PyTorch or JAX. Experience training or fine-tuning large language models, or tabular foundation models (e.g. TabPFN). Strong background in machine learning on tabular data, including classical baselines (e.g. gradient boosting), and comfortable with SQL, pandas, and messy real-world data. Not afraid of contributing to a big codebase; finds their way around independently with little guidance. Writes clean, readable, high-performance, fault-tolerant Python code. Doesn’t need roadmaps: moves independently and navigates uncertainty with confidence. Low-ego, collaborative and eager to learn. Track record of success through personal projects, professional projects or academia. Nice to have Ex-founder or builder PhD / Master in a relevant field (Computer Science, Statistics, Machine Learning) — exceptional candidates from other backgrounds welcome. Experience with text-to-SQL, table question answering, or spreadsheet agents. Experience with reinforcement learning using verifiable rewards (e.g. query execution). Experience working on large code bases or large machine learning models at scale. Contributions to a large open-source or industry codebase. Publications in top academic journals or conferences. Enjoys improving existing code: typing, tests, CI pipelines. What We Offer We offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks. For the most up-to-date details on benefits available in your location, please refer to our Benefits page . Privacy Policy Your privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy . Find Jobs in France on Arbeitnow",
    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-tabular-data-paris-214645",
    "posted": "2026-12-24T09:40:15+00:00",
    "remote": false,
    "id": "fd4b929c103aea09",
-   "score": 40,
-   "why": [
-    "skills: python, machine learning, ai",
-    "visa/relocation"
-   ],
-   "region": "europe",
-   "first_seen": "2026-12-24T13:37:27.819946+00:00"
-  },
-  {
-   "source": "arbeitnow",
-   "src_id": "applied-scientist-formal-methods-paris-249651",
-   "title": "Applied Scientist - Formal Methods",
-   "company": "Mistral.ai",
-   "location": "Paris",
-   "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. About The Job Mistral AI is seeking Applied Scientists and Research Engineers focused on formal methods. You will design, train, and deploy SOTA large language models and apply them to diverse use cases. You'll work cross-functionally with internal and external science, engineering, and product teams to deliver high-impact AI solutions. What you will do Run pre-training, post-training and deploy state of the art models on large clusters. Generate and curate datasets for theorem proving and software verification, and build evaluators and benchmarks for formal reasoning. Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment. Collaborate with cross-functional teams to tackle complex use cases. Manage research projects and communications with client research teams. About you Fluent in English with excellent communication skills. Expert with PyTorch or JAX. Experience training or fine-tuning large language models for reasoning, code, or formal methods. Strong background in formal methods or software verification, with hands-on experience using Lean (ideally Lean 4) or another proof assistant. Clean, readable, high-performance Python code. Doesn't need roadmaps. Ships. Low-ego, collaborative and eager to learn. Track record of success through personal projects, professional projects or academia. Nice to have PhD / Master in a relevant field (Computer Science, Mathematics, Machine Learning). Experience with autoformalization, proof automation, or verified code generation. Experience with reinforcement learning using verifiable rewards, ideally from Lean or other proof assistants. Contributions to a large open-source or industry codebase. Publications in top academic journals or conferences. Enjoys improving existing code: typing, tests, CI pipelines. What We Offer We offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks. For the most up-to-date details on benefits available in your location, please refer to our Benefits page . Privacy Policy Your privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy . Find more English Speaking Jobs in France on Arbeitnow",
-   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-formal-methods-paris-249651",
-   "posted": "2026-12-24T09:40:15+00:00",
-   "remote": false,
-   "id": "dbf95b6f90dfcc0c",
    "score": 40,
    "why": [
     "skills: python, machine learning, ai",
@@ -1207,7 +1282,7 @@
    "title": "Data Talent",
    "company": "Prijsvrij Vakanties",
    "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
-   "description": "Krijg jij energie van data en wil je bouwen aan iets waar je echt trots op kunt zijn? Bij Prijsvrij Vakanties en D-reizen draait alles om data: van betrouwbare datastromen tot automatiseringen, dashboards en analyses die collega’s helpen betere keuzes te maken. Ons data team groeit, en daarbij geloven we in één ding: de juiste persoon is belangrijker dan de juiste functietitel. Ben jij een echt datatalent? Dan maken we graag een plek voor je. Vertel ons waar jouw krachten liggen, dan kijken we samen hoe jij het beste tot je recht komt in ons team. ✈️ Bij ons data team kun je terecht als: Data Engineer: je bouwt en beheert pipelines, databases en koppelingen, en zorgt dat data klopt en beschikbaar is; AI Engineer: je bouwt toepassingen met LLM’s en AI-agents en zorgt dat AI echt waarde toevoegt in onze processen; Data Scientist: je ontwikkelt voorspellende modellen en zet machine learning en AI in waar het waarde toevoegt; Data Analyst: je vertaalt vragen uit de organisatie naar heldere analyses en bouwt dashboards in Power BI die collega’s dagelijks gebruiken; Business Analyst: je vormt de brug tussen de business en het data team, en zorgt dat de juiste vragen worden beantwoord. Herken je jezelf in een combinatie van deze rollen? Nog beter! Dit krijg jij: De allerbeste deal! De reis van jouw leven met een positie in een informele organisatie, waar harde werkers het verschil maken voor onze klanten. De mogelijkheid om je intern te ontwikkelen en door te groeien. Wij ontvangen je met open armen in een hecht en gezellig team, waar je samen met je collega’s bijdraagt aan onze missie: een zorgeloze reis voor de beste prijs! Een salaris dat past bij jouw ervaring en verantwoordelijkheden; 25 vakantiedagen (bij fulltime) en 8% vakantiegeld; Een goede pensioenregeling via Nationale Nederlanden; Korting op je eigen vakanties én Friends & Family-korting om weg te geven; Reiskostenvergoeding vanaf 10 kilometer enkele reis; Volop ontwikkelmogelijkheden via My Academy; Een moderne werkplek in het bruisende hart van ‘s-Hertogenbosch; Office gym, een handig fietsplan en collectiviteitskorting bij CZ; Gezelligheid gegarandeerd met onze vrijdagmiddagborrels, Bossche bollen als er iets te vieren is én maandelijks een padeltoernooi. Of je al een tijdje werkt en toe bent aan een volgende stap, of net bent afgestudeerd: je bent welkom. Talent zit niet in je leeftijd, maar in wat je kunt en wat je nog wilt leren. Jij (gaat op vakantie en) neemt mee: Een afgeronde hbo of wo-opleiding; Een technische basis, opgedaan tijdens je studie of in een eerdere baan, en de wil om die verder uit te bouwen; Ambitie om het beste uit data te halen, en uit jezelf; Een analytische blik: je ziet patronen in data en weet wat je er wel en niet uit kunt concluderen; Een zelfstandige en gestructureerde houding, waarmee je makkelijk schakelt bij ad-hoc vragen; Uitstekende beheersing van de Nederlandse en Engelse taal; Je woont in de regio Den Bosch en haalt energie uit samenwerken met collega’s op kantoor. Ready for take-off? Klaar om samen met ons data om te zetten in een zorgeloze reis voor de beste prijs? We maken graag kennis met je! Nog vragen? We zijn maar één belletje of WhatsAppje van je verwijderd: 06 45 49 13 03. Find Jobs in Netherlands on Arbeitnow",
+   "description": "Krijg jij energie van data en wil je bouwen aan iets waar je echt trots op kunt zijn? Bij Prijsvrij Vakanties en D-reizen draait alles om data: van betrouwbare datastromen tot automatiseringen, dashboards en analyses die collega’s helpen betere keuzes te maken. Ons data team groeit, en daarbij geloven we in één ding: de juiste persoon is belangrijker dan de juiste functietitel. Ben jij een echt datatalent? Dan maken we graag een plek voor je. Vertel ons waar jouw krachten liggen, dan kijken we samen hoe jij het beste tot je recht komt in ons team. ✈️ Bij ons data team kun je terecht als: Data Engineer: je bouwt en beheert pipelines, databases en koppelingen, en zorgt dat data klopt en beschikbaar is; AI Engineer: je bouwt toepassingen met LLM’s en AI-agents en zorgt dat AI echt waarde toevoegt in onze processen; Data Scientist: je ontwikkelt voorspellende modellen en zet machine learning en AI in waar het waarde toevoegt; Data Analyst: je vertaalt vragen uit de organisatie naar heldere analyses en bouwt dashboards in Power BI die collega’s dagelijks gebruiken; Business Analyst: je vormt de brug tussen de business en het data team, en zorgt dat de juiste vragen worden beantwoord. Herken je jezelf in een combinatie van deze rollen? Nog beter! Dit krijg jij: De allerbeste deal! De reis van jouw leven met een positie in een informele organisatie, waar harde werkers het verschil maken voor onze klanten. De mogelijkheid om je intern te ontwikkelen en door te groeien. Wij ontvangen je met open armen in een hecht en gezellig team, waar je samen met je collega’s bijdraagt aan onze missie: een zorgeloze reis voor de beste prijs! Een salaris dat past bij jouw ervaring en verantwoordelijkheden; 25 vakantiedagen (bij fulltime) en 8% vakantiegeld; Een goede pensioenregeling via Nationale Nederlanden; Korting op je eigen vakanties én Friends & Family-korting om weg te geven; Reiskostenvergoeding vanaf 10 kilometer enkele reis; Volop ontwikkelmogelijkheden via My Academy; Een moderne werkplek in het bruisende hart van ‘s-Hertogenbosch; Office gym, een handig fietsplan en collectiviteitskorting bij CZ; Gezelligheid gegarandeerd met onze vrijdagmiddagborrels, Bossche bollen als er iets te vieren is én maandelijks een padeltoernooi. Of je al een tijdje werkt en toe bent aan een volgende stap, of net bent afgestudeerd: je bent welkom. Talent zit niet in je leeftijd, maar in wat je kunt en wat je nog wilt leren. Jij (gaat op vakantie en) neemt mee: Een afgeronde hbo of wo-opleiding; Een technische basis, opgedaan tijdens je studie of in een eerdere baan, en de wil om die verder uit te bouwen; Ambitie om het beste uit data te halen, en uit jezelf; Een analytische blik: je ziet patronen in data en weet wat je er wel en niet uit kunt concluderen; Een zelfstandige en gestructureerde houding, waarmee je makkelijk schakelt bij ad-hoc vragen; Uitstekende beheersing van de Nederlandse en Engelse taal; Je woont in de regio Den Bosch en haalt energie uit samenwerken met collega’s op kantoor. Ready for take-off? Klaar om samen met ons data om te zetten in een zorgeloze reis voor de beste prijs? We maken graag kennis met je! Nog vragen? We zijn maar één belletje of WhatsAppje van je verwijderd: 06 45 49 13 03. Find more English Speaking Jobs in Netherlands on Arbeitnow",
    "url": "https://www.arbeitnow.nl/jobs/companies/prijsvrij-vakanties/data-talent-s-hertogenbosch-218815",
    "posted": "2026-12-25T12:51:49+00:00",
    "remote": false,
@@ -1278,44 +1353,6 @@
    ],
    "region": "europe",
    "first_seen": "2026-12-17T12:45:30.766936+00:00"
-  },
-  {
-   "source": "arbeitnow",
-   "src_id": "internship-data-analytics-amsterdam-331419",
-   "title": "Internship Data Analytics",
-   "company": "Amsterdam Music Harbour",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "description": "At Warner Music Benelux, we’re a collective of music makers and music lovers, innovators and inspired entrepreneurs, game-changing creatives, and passionate team members. Here, we know that each talent makes our collective bolder and brighter. We are guided by four core principles that underpin everything we do across all our diverse businesses: Music is Everything: Music is our passion, and we can never get enough. Tastes, trends, and tech will change, but great artists and songwriters will always be our driving force. Global Growth, Local Expertise: Music is a global language. Through communication and collaboration, our success can come from anywhere and translate everywhere. Innovation and Insight: Pushing the boundaries requires the best information and the boldest imagination. We use both to create the future. Empowered by People: Like the artists we serve and the music they make, our differences make us stronger. This is a place where every talent can belong and build a career. We work for international and domestic artists, like Dua Lipa, Ed Sheeran, Coldplay, Red Hot Chili Peppers, Roxy Dekker, CHO, Ruben Annink, Zoë Livay, Jokke, Jinho9, Antoon etc. About the role: As a Data Analytics intern you are part of the Digital team. You work closely with, among others, the Head of Digital and the Data Analyst. We are looking for an analytical and commercial person with a strong interest in and knowledge of music, who wants to take data analytics to the next level! What you’ll do: Make analyses for artists, releases, playlists & more; Visualize data for internal and external stakeholders; Create dashboards (using Tableau); Contribute to the digital/commercial team. Job requirements: You… are studying at HBO or WO; understand Dutch ; are available for five months, at least four days a week (fulltime); have a passion for music and proactive attitude; are acquainted with SQL, R or Python (preferably SQL); have experience with data visualisation tools. What do we offer? An informal work environment within a creative and talented team, room for personal development and a monthly compensation. During your internship you will get the opportunity to get to know Warner Music Benelux as a company and the music industry itself. Love this internship and want to apply? Send your resume and cover letter to ----- stating ‘Internship Data Analytics’. We look forward to your application and will contact you as soon as possible. About us Warner Music Benelux is part of the Warner Music Group, one of the largest music companies in the world with legendary labels such as Atlantic, Warner Records, Parlophone, Sire and Rhino. Our offices are based in Amsterdam and Brussels. We champion emerging artists and superstars like Ed Sheeran, Dua Lipa, Coldplay, David Guetta, Dopebwoy, Aya Nakamura, Lizzo, Fred Again.., CHO and Jinho 9. Our renowned publishing company, Warner Chappell Music, represents genre-spanning songwriters and producers through a catalogue of more than one million copyrights worldwide. We’re the home to WMX - the next generation services division that connects artists with fans and amplifies brands in creative, immersive, and engaging ways – and Alternative Distribution Alliance (ADA) – the ground-breaking distribution company for independent artists and labels. For more information about Warner Music Benelux, check www.warnermusicbenelux.com. INTERESTED? Just click on \"apply”. We’re looking forward to getting to know you. The internship starts in February 2027. Find more English Speaking Jobs in Netherlands on Arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/amsterdam-music-harbour/internship-data-analytics-amsterdam-331419",
-   "posted": "2026-12-23T18:31:35+00:00",
-   "remote": false,
-   "id": "0249d6c3f422e687",
-   "score": 38,
-   "why": [
-    "skills: python",
-    "junior-friendly"
-   ],
-   "region": "europe",
-   "first_seen": "2026-12-24T13:37:27.819946+00:00"
-  },
-  {
-   "source": "arbeitnow",
-   "src_id": "launcher-propulsion-functional-engineer-munich-464021",
-   "title": "Launcher Propulsion Functional Engineer",
-   "company": "The Exploration Company",
-   "location": "Munich",
-   "description": "Here at The Exploration Company, we are building spacecraft for humanity. We are looking for a Propulsion Functional Engineer to join our team in Munich, Germany. As part of the Propulsion System team, you will help define how the main propulsion system is laid out and how it behaves. That system covers the feed, pressurisation, fill-and-drain and conditioning systems, interfacing with LOX/Methane engines. You will make sure these parts work together across every phase: ground filling, chill-down, engine start, flight, shutdown and safing. You will also make sure the system meets what the the mission needs from it. The work is hands-on and test-driven. You will build system models, use them to shape test campaigns, and correct them against test data. Key Responsibilities As a Propulsion Functional Engineer, your responsibilities will include: 1. Functional Performance Analysis Run the performance, sensitivity and risk analyses that support the architecture trade-offs, and provide technical assessments for component selection and make-or-buy decisions Calculate and track the propulsion system budgets and margins (pressure drops, pressurant, residual propellant, NPSP, engine inlet conditions) against the allocations. 2. Modelling & Simulation Develop, own and maintain the detailed steady-state and transient models of the propulsion system (EcosimPro/ESPSS, Python), covering pressurisation, chill-down, engine start-up and shutdown, and draining to depletion Make these models available as the reference for analyses run by the propulsion, stage and control teams 3. Operating Sequences Define and optimise the detailed operating sequences (fill, conditioning, chill-down, pressurisation, start, shutdown, safing) and their timing, within the CONOPS Provide functional inputs to the control system: sequence logic, transient limits and red-line values 4. Requirements, Interfaces & Reliability Support Check requirements by analysis, and supply the functional values used in the specification and interface documents (such as inlet conditions, flows, transients) Use transient simulation to quantify how failures spread and what they cause, as input to the FMEA and failure detection strategy owned by the Architect 5. Testing & Model Validation Define the operating conditions and sequences for subsystem and integrated tests (cold-flow, pressurisation, chill-down, hot-fire, stage tests), in line with the Verification & Validation strategy Analyse test data, check and correct the models against it, and feed the lessons back into design What we would love to see from you Master's Degree or higher (or NZ and AUS \"Bachelor with honors\") in Mechanical Engineering, Aerospace Engineering, or a related and applicable technical discipline. Alternatively, a bachelor's degree with substantial relevant experience Minimum 2 years of proven experience working with propulsion systems Strong knowledge of fluid dynamics and thermodynamics Fluency in English; proficiency in German or French are an asset Basic knowledge of aerospace standards (e.g. ECSS, NASA guidelines) Experience with modelling and simulation tools (e.g. EcosimPro) and/or experience writing scripts in Python Hands-on experience developing hardware from concept to working prototypes is an asset Skills and Behaviors Strong ability to work in close collaboration with others Strong oral and written communication skills Strong analysis and problem-solving skills Strong research skills and ability to infer useful information from partial or even contradictory sources Drive towards excellence coupled with ability to work within time constraints Proficiency in organization and prioritization of tasks Behavior consistent with The Exploration Company’s core values of Mission, Vision, Integrity, Excellence and Teamwork Enthusiasm for space exploration: be ready to have an impact on the future global space industry Why you should join us! What makes us special here at The Exploration Company and why we think",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/launcher-propulsion-functional-engineer-munich-464021",
-   "posted": "2026-12-24T09:40:16+00:00",
-   "remote": false,
-   "id": "09576a269086b196",
-   "score": 38,
-   "why": [
-    "skills: python",
-    "junior-friendly"
-   ],
-   "region": "europe",
-   "first_seen": "2026-12-24T13:37:27.819946+00:00"
   },
   {
    "source": "arbeitnow",
@@ -1393,6 +1430,82 @@
    "first_seen": "2026-12-26T12:46:26.729619+00:00"
   },
   {
+   "source": "arbeitnow",
+   "src_id": "founding-account-executive-dach-germany-406305",
+   "title": "Founding Account Executive (DACH)",
+   "company": "Condukt",
+   "location": "Germany",
+   "description": "About Us Condukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity. Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, increasing efficiency, and strengthening compliance. We were founded by former operators and builders with deep experience in banking, payments, and lending. Today, our team spans across London and Porto, bringing together engineers, product owners, and operators from companies like Revolut, Meta, Block (Square), SumUp, American Express, Yandex, Taktile, Vertice, and OakNorth. Trusted by leading regulated entities, including Wise, Tide, Mollie, Shift4, Flatpay, and myPOS, Condukt is backed by top investors, including Lightspeed Venture Partners and MMC Ventures. Position Overview We are looking for a Founding Account Executive to own and grow DACH for Condukt, by owning and closing complex, high-value enterprise deals across financial services. In this role, you will lead the full sales cycle, from early discovery and solution design through negotiation and close, working with high-growth fintechs. You’ll operate as a trusted advisor to senior decision-makers, helping them navigate complex compliance challenges while unlocking growth with Condukt’s real-time identity and AI-powered platform. As an early-stage, fast-growing company, we value people who take ownership, move with urgency, and are excited to help build both a category-defining product and a repeatable enterprise sales motion. You’ll work closely with Account Management, Product, Engineering, and Leadership to shape how we sell, who we sell to, and how we win. If you thrive in consultative enterprise sales, enjoy solving hard problems with customers, and want meaningful influence over strategy and execution, this role is for you. Owning DACH This is our first role dedicated to DACH: Carry the DACH number, from pipeline and forecast through to close Open the territory from scratch and land our first local reference customers Sell in German, and feed what you hear in the market back to Product What you’ll do: Own the full enterprise sales cycle for new strategic customers in DACH, from first conversation through contract negotiation and close Lead complex, multi-stakeholder deal processes (6+ months), navigating procurement, legal, security, and compliance reviews Build strong relationships with senior stakeholders across Risk & Compliance, Product, Operations, and C-suite, positioning Condukt as a long-term strategic partner Run discovery-led, consultative sales processes that deeply understand customer workflows, regulatory constraints, and success metrics Craft and deliver executive-level and technical presentations, tailoring value propositions to diverse audiences Partner closely across teams to ensure smooth handoffs, successful implementations, and expansion readiness post-close Collaborate with Product and Engineering to shape roadmap priorities, providing structured feedback from the field Contribute to the development of scalable sales playbooks, pricing frameworks, and go-to-market strategy for DACH Represent Condukt at industry events, conferences, and customer forums in DACH What you bring: Native or professional German, plus fluent English Proven experience closing complex enterprise SaaS deals with financial institutions, fintechs, or regulated enterprises Strong track record of exceeding quota in long, consultative sales cycles (6+ months) with multi-six- and seven-figure ACVs Ability to navigate large, matrixed organizations and influence multiple decision-makers and economic buyers Deep commercial acumen paired with strong product intuition, being able to sell value, not just features Exceptional communication and storytelling skills, equally comfortable with executives and technical stakeholders Analytical, structured approach to sales, ",
+   "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-406305",
+   "posted": "2026-12-26T15:40:12+00:00",
+   "remote": false,
+   "id": "a660476a525aa07b",
+   "score": 38,
+   "why": [
+    "skills: ai, express",
+    "junior-friendly"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
+   "source": "arbeitnow",
+   "src_id": "founding-account-executive-france-paris-93692",
+   "title": "Founding Account Executive (France)",
+   "company": "Condukt",
+   "location": "Paris",
+   "description": "About Us Condukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity. Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, increasing efficiency, and strengthening compliance. We were founded by former operators and builders with deep experience in banking, payments, and lending. Today, our team spans across London and Porto, bringing together engineers, product owners, and operators from companies like Revolut, Meta, Block (Square), SumUp, American Express, Yandex, Taktile, Vertice, and OakNorth. Trusted by leading regulated entities, including Wise, Tide, Mollie, Shift4, Flatpay, and myPOS, Condukt is backed by top investors, including Lightspeed Venture Partners and MMC Ventures. Position Overview We are looking for a Founding Account Executive to lead Condukt's expansion in France, by owning and closing complex, high-value enterprise deals across financial services. In this role, you will lead the full sales cycle, from early discovery and solution design through negotiation and close, working with high-growth fintechs. You'll operate as a trusted advisor to senior decision-makers, helping them navigate complex compliance challenges while unlocking growth with Condukt's real-time identity and AI-powered platform. As an early-stage, fast-growing company, we value people who take ownership, move with urgency, and are excited to help build both a category-defining product and a repeatable enterprise sales motion. You'll work closely with Account Management, Product, Engineering, and Leadership to shape how we sell, who we sell to, and how we win. If you thrive in consultative enterprise sales, enjoy solving hard problems with customers, and want meaningful influence over strategy and execution, this role is for you. Owning France This is our first hire dedicated to France: Carry the French number, from pipeline and forecast through to close Open the territory from scratch and land our first local reference customers Sell in French, and feed what you hear in the market back to Product What you’ll do: Own the full enterprise sales cycle for new strategic customers in France, from first conversation through contract negotiation and close Lead complex, multi-stakeholder deal processes (6+ months), navigating procurement, legal, security, and compliance reviews Build strong relationships with senior stakeholders across Risk & Compliance, Product, Operations, and C-suite, positioning Condukt as a long-term strategic partner Run discovery-led, consultative sales processes that deeply understand customer workflows, regulatory constraints, and success metrics Craft and deliver executive-level and technical presentations, tailoring value propositions to diverse audiences Partner closely across teams to ensure smooth handoffs, successful implementations, and expansion readiness post-close Collaborate with Product and Engineering to shape roadmap priorities, providing structured feedback from the field Contribute to the development of scalable sales playbooks, pricing frameworks, and go-to-market strategy for France Represent Condukt at industry events, conferences, and customer forums, acting as a trusted voice within the fintech ecosystem What you bring: Native or professional French, plus fluent English Proven experience closing complex enterprise SaaS deals with financial institutions, fintechs, or regulated enterprises Strong track record of exceeding quota in long, consultative sales cycles (6+ months) with multi-six- and seven-figure ACVs Ability to navigate large, matrixed organizations and influence multiple decision-makers and economic buyers Deep commercial acumen paired with strong product intuition, being able to sell value, not just features Exceptional communication and storytelling skills, equally comfortable with executives and te",
+   "url": "https://www.arbeitnow.fr/jobs/companies/condukt/founding-account-executive-france-paris-93692",
+   "posted": "2026-12-26T15:40:13+00:00",
+   "remote": false,
+   "id": "5ca2fb630eaeffc8",
+   "score": 38,
+   "why": [
+    "skills: ai, express",
+    "junior-friendly"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
+   "source": "arbeitnow",
+   "src_id": "2027-masters-graduates-consulting-associate-european-competition-practice-london-85648",
+   "title": "[2027 Master's graduates] Consulting Associate (European Competition practice)",
+   "company": "charlesriverassociates",
+   "location": "London",
+   "description": "<p><strong>About Charles River Associates</strong></p> <p><strong><a href=\"http://www.crai.com/\">Charles River Associates</a></strong> is a leading global consulting firm that offers economic, financial, and strategic expertise to major law firms, corporations, and governments around the world. Since 1965, CRA experts have combined rigorous cutting-edge research, state-of-the-art methodology, and proven experience to address our clients’ most complex challenges.</p> <p>CRA's <strong><a href=\"https://ecp.crai.com/\">European Competition practice</a></strong> specialises in providing economic advice on matters of competition policy and regulation. We assist firms and their legal advisors in all types of competition proceedings before competition authorities and courts: mergers and acquisitions, abuse of dominance allegations, cartels, restrictive commercial agreements, market investigations, litigation and disputes, intellectual property or state aid. We also provide advice to regulatory authorities in similar matters.</p> <p>We have played a key role in many cases that have shaped European competition policy in recent years: from aerospace to software, and manufacturing to transportation. More recently, we have been at the forefront of economic thinking in antitrust investigations and regulation in the tech sector.</p> <p><em>We seek candidates for our London, UK location.</em></p> <p><strong>Position Overview</strong></p> <p>The Consulting Associate position is the entry-level position for applicants with a postgraduate qualification in economics. Consulting Associates work closely with senior consultants, scholars and industry experts on project teams, and will have the opportunity to immediately work on some of the largest, high-profile and most significant competition cases in Europe, providing conceptual and practice input to projects. A typical Consulting Associate would:</p> <ul> <li>Identify potential issues and conduct analyses that can be used to illustrate economic arguments;</li> <li>Assemble compelling evidence from data and research that support our expert opinions and business recommendations;</li> <li>Program, build models and/or perform regression analyses in statistical analysis programs (such as Stata, Python, R), including large data projects requiring use of cloud computing;</li> <li>Assist in the development and presentation of client deliverables, including expert reports and white papers summarising opinions, conclusions, and recommendations using financial, market, industry or client-proprietary data;</li> <li>Interact with clients and communicate complicated economic concepts and arguments to non-experts in an understandable, accessible manner;</li> <li>Ensure the integrity and accuracy of analyses and opinions; and</li> <li>Participate in practice-building activities (training, recruiting, publication, expertise sharing, etc.).</li> </ul> <p><strong>Desired Qualifications&nbsp;</strong></p> <ul> <li>First degree in economics with a postgraduate qualification (MSc/MPhil) in economics from well-regarded institutions, graduating between December 2026 and August 2027;</li> <li>Strong foundation in microeconomics, with a specialism in industrial economics preferred;</li> <li>High degree of numeracy and comfort with data manipulation are essential, familiarity with econometric techniques desirable;</li> <li>Curious and analytical thinkers who bring creative approaches to non-standard problems;</li> <li>Effective oral and written communication skills;</li> <li>Eagerness to learn new skills and programming languages;</li> <li>Demonstrated high level of initiative and leadership;</li> <li>Strong teamwork and collaboration capabilities;</li> <li>Excellent time management and task prioritisation skills; and</li> <li>Clear and demonstrated interest in consulting through coursework, work experience, activities, or attendance at CRA recruiting events.</li> </ul> <p><em>As much of our work occurs in our offices, mini",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-masters-graduates-consulting-associate-european-competition-practice-london-85648",
+   "posted": "2026-12-27T06:55:14+00:00",
+   "remote": false,
+   "id": "94f305e228d3ee8e",
+   "score": 38,
+   "why": [
+    "skills: python",
+    "junior-friendly"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
+   "source": "arbeitnow",
+   "src_id": "2027-bachelors-graduates-analyst-european-competition-practice-london-325826",
+   "title": "[2027 Bachelor's graduates] Analyst (European Competition practice)",
+   "company": "charlesriverassociates",
+   "location": "London",
+   "description": "<p><strong>About Charles River Associates</strong></p> <p><strong><a href=\"http://www.crai.com/\">Charles River Associates</a></strong> is a leading global consulting firm that offers economic, financial, and strategic expertise to major law firms, corporations, and governments around the world.&nbsp; CRA advises clients on economic and financial matters pertaining to litigation and regulatory proceedings, and guides corporations through critical business strategy and performance-related issues. Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with clear, implementable solutions to complex business concerns.</p> <p>CRA's <strong><a href=\"https://ecp.crai.com/\">European Competition practice</a></strong> specialises in providing economic advice on matters of competition policy and regulation. We assist firms and their legal advisors in all types of competition proceedings before competition authorities and courts: mergers and acquisitions, abuse of dominance allegations, cartels, restrictive commercial agreements, market investigations, litigation and disputes, intellectual property or state aid. We also provide advice to regulatory authorities in similar matters.</p> <p>We have played a key role in many cases that have shaped European competition policy in recent years: from aerospace to software, and manufacturing to transportation. More recently, we have been at the forefront of economic thinking in antitrust investigations and regulation in the tech sector.</p> <p><em>We seek candidates for our London, UK location.</em></p> <p><strong>Position Overview</strong></p> <p>The Analyst position is the entry-level position for applicants with an undergraduate qualification in economics. Analysts work closely with senior consultants, scholars and industry experts on project teams, and will have the opportunity to immediately work on some of the largest, high-profile and most significant competition cases in Europe, providing conceptual and practice input to projects. A typical Analyst would:</p> <ul> <li>Identify potential issues and conduct analyses that can be used to illustrate economic arguments;</li> <li>Assemble compelling evidence from data and research that support our expert opinions and business recommendations;</li> <li>Program, build models, and/or perform regression analyses in statistical analysis programs (such as Stata, Python, R), including large data projects requiring use of cloud computing;</li> <li>Assist in the development and presentation of client deliverables, including expert reports and white papers summarising opinions, conclusions, and recommendations using financial, market, industry or client-proprietary data;</li> <li>Interact with clients and communicate complicated economic concepts and arguments to non-experts in an understandable, accessible manner;</li> <li>Ensure the integrity and accuracy of analyses and opinions; and</li> <li>Participate in practice-building activities (training, recruiting, publication, expertise sharing, etc.).</li> </ul> <p><strong>Desired Qualifications&nbsp;</strong></p> <ul> <li>An undergraduate qualification (BSc/BA) in economics from well-regarded institutions, graduating between December 2026 and August 2027. The position is ideally suited to candidates considering post-graduate study who would appreciate 1-2 year's employment experience and an insight into the world of economic consulting before returning to university for a postgraduate qualification;</li> <li>Strong foundation in microeconomics, with a specialism in industrial economics preferred;</li> <li>High degree of numeracy and comfort with data manipulation are essential, familiarity with econometric techniques desirable;</li> <li>Curious and analytical thinkers who bring creative approaches to non-standard problems;</li> <li>Effective oral and written communication skills;</li> <li>Eagerness to learn new skills and programm",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-bachelors-graduates-analyst-european-competition-practice-london-325826",
+   "posted": "2026-12-27T06:55:14+00:00",
+   "remote": false,
+   "id": "d4c5e679048faa6c",
+   "score": 38,
+   "why": [
+    "skills: python",
+    "junior-friendly"
+   ],
+   "region": "europe",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
+  },
+  {
    "source": "greenhouse",
    "src_id": "gitlab:8973357002",
    "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
@@ -1410,6 +1523,25 @@
    ],
    "region": "remote",
    "first_seen": "2026-12-18T12:23:42.615183+00:00"
+  },
+  {
+   "source": "jobicy",
+   "src_id": "171863",
+   "title": "Software Engineer (Python/Linux/Packaging)",
+   "company": "Canonical",
+   "location": "LATAM, Canada, USA",
+   "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders… Any",
+   "url": "https://jobicy.com/jobs/171863-software-engineer-python-linux-packaging-2",
+   "posted": "2026-12-26T14:46:34+00:00",
+   "remote": true,
+   "id": "052fbd64bb85501f",
+   "score": 37,
+   "why": [
+    "title",
+    "skills: python, ai"
+   ],
+   "region": "remote",
+   "first_seen": "2026-12-27T12:58:02.762643+00:00"
   }
  ]
 }
